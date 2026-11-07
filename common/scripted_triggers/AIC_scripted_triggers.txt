@@ -1,0 +1,12 @@
+is_american_civil_war_state = {
+    OR = {
+        original_tag = USA
+        original_tag = CSA
+        original_tag = SGV
+        original_tag = TEX
+        original_tag = NSF
+        original_tag = CGV
+        original_tag = CSG
+        original_tag = NGV
+    }
+}

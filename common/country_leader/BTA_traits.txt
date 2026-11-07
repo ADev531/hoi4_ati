@@ -1,0 +1,15 @@
+leader_traits = {
+    high_level_manager = {
+        random = no
+    }
+
+    furry_recruitment_team_manager = {
+        random = no
+        weekly_manpower = 1000
+    }
+
+    human_recruitment_team_manager = {
+        random = no
+        weekly_manpower = 200
+    }
+}

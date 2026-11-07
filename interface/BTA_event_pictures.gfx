@@ -1,0 +1,6 @@
+spriteTypes = {
+    spriteType = {
+        name = GFX_report_ZCC_flag
+        textureFile = "gfx/event_pictures/report_event/ZCC/report_ZCC_flag.dds"
+    }
+}

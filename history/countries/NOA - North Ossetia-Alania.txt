@@ -1,0 +1,32 @@
+capital = 828
+
+oob = "NOA_2000"
+
+set_research_slots = 2
+set_convoys = 0
+set_stability = 0.5
+    
+set_politics = {
+    ruling_party = progressivism
+    last_election = "2000.1.1"
+    election_frequency = 48
+    elections_allowed = yes
+}
+    
+set_popularities = {
+    anarchism = 6
+    communism = 6
+    libertarian_socialism = 6
+    social_democracy = 6
+    progressivism = 16
+    liberalism = 6
+    liberal_conservatism = 6
+    conservatism = 6
+    authoritarian_conservatism = 6
+    despotism = 6
+    pseudo_fascism = 6
+    fascism = 6
+    national_socialism = 6
+    third_position = 6
+    transcendentalism = 6
+}

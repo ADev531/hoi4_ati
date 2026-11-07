@@ -1,0 +1,61 @@
+characters = {
+    ZCC_polishhussar = {
+        portraits = {
+            civilian = {
+                large = "gfx/leaders/ZCC/Polishhussar.png"
+            }
+        }
+
+        country_leader = {
+			ideology = civil_libertarianism
+		}
+    }
+
+    ZCC_adev531 = {
+        portraits = {
+            civilian = {
+                large = "gfx/leaders/ZCC/adev531.png"
+            }
+        }
+
+        country_leader = {
+			ideology = centrism
+		}
+    }
+
+    ZCC_yisayangban = {
+        portraits = {
+            civilian = {
+                large = "gfx/leaders/ZCC/adev531.png"
+            }
+        }
+
+        country_leader = {
+            ideology = progressivism_ideology
+        }
+    }
+
+    ZCC_merkava = {
+        portraits = {
+            civilian = {
+                large = "gfx/leaders/ZCC/Merkava.png"
+            }
+        }
+
+        country_leader = {
+            ideology = military_government
+        }
+    }
+
+    ZCC_miles = {
+        portraits = {
+            civilian = {
+                large = "gfx/leaders/ZCC/Miles.png"
+            }
+        }
+
+        country_leader = {
+            ideology = progressivism_ideology
+        }
+    }
+}

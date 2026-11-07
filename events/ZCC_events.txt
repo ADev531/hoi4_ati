@@ -1,0 +1,120 @@
+add_namespace = zcc
+
+country_event = {
+	id = zcc.1
+	title = zcc.1.t
+	desc = zcc.1.d
+	picture = GFX_report_ZCC_flag
+
+	fire_only_once = yes
+	is_triggered_only = yes
+
+	trigger = {
+		tag = ZCC
+	}
+
+	option = {
+		name = zcc.1.a
+
+		set_cosmetic_tag = ZCC_creator
+		
+		hidden_effect = {
+			set_politics = {
+				ruling_party = liberalism
+				last_election = "1999.1.25"
+				election_frequency = 1
+				elections_allowed = no
+			}
+
+			set_party_name = {
+				ideology = anarchism
+				name = ZCC_zeta_anarchism_party
+				long_name = ZCC_zeta_anarchism_party_long
+			}
+
+			set_party_name = {
+				ideology = communism
+				name = ZCC_zeta_communism_party
+				long_name = ZCC_zeta_communism_party_long
+			}
+
+			set_party_name = {
+				ideology = libertarian_socialism
+				name = ZCC_zeta_libertarian_socialism_party
+				long_name = ZCC_zeta_libertarian_socialism_party_long
+			}
+
+			set_party_name = {
+				ideology = social_democracy
+				name = ZCC_zeta_social_democracy_party
+				long_name = ZCC_zeta_social_democracy_party_long
+			}
+
+			set_party_name = {
+				ideology = progressivism
+				name = ZCC_zeta_progressivism_party
+				long_name = ZCC_zeta_progressivism_party_long
+			}
+
+			set_party_name = {
+				ideology = liberalism
+				name = ZCC_zeta_liberalism_party
+				long_name = ZCC_zeta_liberalism_party_long
+			}
+
+			set_party_name = {
+				ideology = liberal_conservatism
+				name = ZCC_zeta_liberal_conservatism_party
+				long_name = ZCC_zeta_liberal_conservatism_party_long
+			}
+
+			set_party_name = {
+				ideology = conservatism
+				name = ZCC_zeta_conservatism_party
+				long_name = ZCC_zeta_conservatism_party_long
+			}
+
+			set_party_name = {
+				ideology = authoritarian_conservatism
+				name = ZCC_zeta_authoritarian_conservatism_party
+				long_name = ZCC_zeta_authoritarian_conservatism_party_long
+			}
+
+			set_party_name = {
+				ideology = despotism
+				name = ZCC_zeta_despotism_party
+				long_name = ZCC_zeta_despotism_party_long
+			}
+
+			set_party_name = {
+				ideology = pseudo_fascism
+				name = ZCC_zeta_pseudo_fascism_party
+				long_name = ZCC_zeta_pseudo_fascism_party_long
+			}
+
+			set_party_name = {
+				ideology = fascism
+				name = ZCC_zeta_fascism_party
+				long_name = ZCC_zeta_fascism_party_long
+			}
+
+			set_party_name = {
+				ideology = third_position
+				name = ZCC_zeta_third_position_party
+				long_name = ZCC_zeta_third_position_party_long
+			}
+
+			set_party_name = {
+				ideology = transcendentalism
+				name = ZCC_zeta_transcendentalism_party
+				long_name = ZCC_zeta_transcendentalism_party_long
+			}
+
+			set_popularities = {
+				progressivism = 25
+				liberalism = 70
+				authoritarian_conservatism = 5
+			}
+		}
+	}
+}

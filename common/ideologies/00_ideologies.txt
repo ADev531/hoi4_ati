@@ -1,0 +1,182 @@
+ideologies = {
+    anarchism = {
+        types = {
+            anarchist_communism = { }
+        }
+
+        color = { 55 58 62 }
+
+        ai_communist = yes
+    }
+
+    communism = {
+        types = {
+            revolutionary_communism = { }
+        }
+
+        color = { 150 15 29 }
+
+        ai_communist = yes
+    }
+
+    libertarian_socialism = {
+        types = {
+            millennial_socialism = { }
+        }
+
+        color = { 215 55 56 }
+
+        ai_communist = yes
+    }
+
+    social_democracy = {
+        types = {
+            social_democracy_ideology = { }
+        }
+
+        color = { 228 119 167 }
+
+        ai_democratic = yes
+    }
+
+    progressivism = {
+        types = {
+            neo_zionism = { }
+            centrism = { }
+
+
+            progressivism_ideology = { }
+            kdjism = { }
+            left_liberalism = { }
+        }
+
+        color = { 239 148 126 }
+
+        ai_democratic = yes
+    }
+
+    liberalism = {
+        types = {
+            classical_liberalism = { }
+
+            civil_libertarianism = { }
+        }
+
+        color = { 233 201 76 }
+
+        ai_democratic = yes
+    }
+
+    liberal_conservatism = {
+        types = {
+            democratic_populism = { }
+        }
+
+        color = { 80 128 191 }
+
+        ai_democratic = yes
+    }
+
+    conservatism = {
+        types = {
+            moderate_putinism = { }
+        }
+
+        color = { 36 89 173 }
+
+        ai_democratic = yes
+    }
+
+    authoritarian_conservatism = {
+        types = {
+            putinism = { }
+        }
+
+        color = { 36 54 94 }
+
+        ai_fascist = yes
+    }
+
+    despotism = {
+        types = {
+            theocracy = { }
+
+            military_government = { }
+        }
+
+        color = { 134 136 138 }
+
+        ai_neutral = yes
+    }
+
+    pseudo_fascism = {
+        types = {
+            salazarism = { }
+        }
+
+        color = { 187 148 109 }
+
+        ai_fascist = yes
+    }
+
+    fascism = {
+        types = {
+            fascism_ideology = { }
+        }
+
+        color = { 128 82 54 }
+
+        ai_fascist = yes
+    }
+
+    national_socialism = {
+        types = {
+            neo_paganist_nazism = { }
+        }
+
+        color = { 75 48 38 }
+
+        ai_fascist = yes
+    }
+
+    third_position = {
+        types = {
+            national_bolshevism = { }
+        }
+
+        color = { 75 112 122 }
+
+        ai_fascist = yes
+    }
+
+    transcendentalism = {
+        types = {
+            eschatological_fanaticism = { }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+            wilderness = {
+                can_be_selected_randomly = no
+            }
+        }
+
+        color = { 75 57 73 }
+
+        ai_fascist = yes
+    }
+}

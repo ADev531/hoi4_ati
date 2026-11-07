@@ -1,0 +1,19 @@
+spriteTypes = {
+    # ZCC
+    spriteType = {
+        name = GFX_portrait_ZCC_furishhussar
+        textureFile = "gfx/leaders/ZCC/Furishhussar.png"
+    }
+
+    # RUS
+    spriteType = {
+        name = GFX_portrait_RUS_vladimir_putin
+        textureFile = "gfx/leaders/RUS/portrait_RUS_vladimir_putin.dds"
+    }
+
+    # SGV
+    spriteType = {
+        name = GFX_portrait_SGV_norman_schwarzkopf
+        textureFile = "gfx/leaders/SGV/portrait_SGV_norman_schwarzkopf.dds"
+    }
+}

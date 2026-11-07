@@ -1,0 +1,11 @@
+spriteTypes = {
+    spriteType = {
+        name = GFX_idea_ZCC_adev531
+        textureFile = "gfx/interface/ideas/ZCC_adev531.png"
+    }
+
+    spriteType = {
+        name = GFX_idea_ZCC_miles
+        textureFile = "gfx/interface/ideas/ZCC_miles.png"
+    }
+}

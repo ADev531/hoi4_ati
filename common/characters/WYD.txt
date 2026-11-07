@@ -1,0 +1,13 @@
+characters = {
+    RUS_vladimir_putin = {
+        portraits = {
+            civilian = {
+                large = GFX_portrait_RUS_vladimir_putin
+            }
+        }
+
+        country_leader = {
+            ideology = putinism
+        }
+    }
+}

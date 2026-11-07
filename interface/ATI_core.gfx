@@ -1,0 +1,15 @@
+spriteTypes = {
+    textSpriteType = {
+		name = "GFX_classic_button"
+		texturefile = "gfx/interface/btn_standard.dds"
+		noOfFrames = 2
+		effectFile = "gfx/FX/buttonstate.lua"
+	}
+
+	textSpriteType = {
+		name = "GFX_classic_button_small"
+		texturefile = "gfx/interface/btn_mini.dds"
+		noOfFrames = 2
+		effectFile = "gfx/FX/buttonstate.lua"
+	}
+}

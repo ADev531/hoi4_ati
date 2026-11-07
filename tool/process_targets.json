@@ -1,0 +1,233 @@
+{
+    "statesToProcess": [
+        {
+            "target": [ "MAN", "MEN", "TIB", "SIK", "CHI", "NXM", "SIC", "GXC", "GDC", "YUN", "XSM", "SHX", 609, 745 ],
+            "history": {
+                "owner": "PRC",
+                "add_core_of": [
+                    "PRC", "CHI"
+                ]
+            }
+        },
+        {
+            "target": [ "TAN" ],
+            "history": {
+                "owner": "RUS",
+                "add_core_of": [
+                    "RUS",
+                    "TAN"
+                ]
+            }
+        },
+        {
+            "target": [ "SOV" ],
+            "history": {
+                "owner": "RUS",
+                "add_core_of": [
+                    "RUS"
+                ]
+            }
+        },
+        {
+            "target": [ 119 ],
+            "history": {
+                "owner": "IRE",
+                "add_core_of": [
+                    "IRE"
+                ]
+            }
+        },
+        {
+            "target": [ 133, 121, 136, 120 ],
+            "history": {
+                "owner": "SCO",
+                "add_core_of": [
+                    "SCO"
+                ]
+            }
+        },
+        {
+            "target": [ 122 ],
+            "history": {
+                "owner": "WLS",
+                "add_core_of": [
+                    "WLS"
+                ]
+            }
+        },
+        {
+            "target": [ 5, 63, 66, 67, 68 ],
+            "history": {
+                "owner": "POL",
+                "add_core_of": [
+                    "POL"
+                ]
+            }
+        },
+        {
+            "target": [ 763 ],
+            "history": {
+                "owner": "RUS",
+                "add_core_of": [
+                    "GER", "POL", "RUS"
+                ]
+            }
+        },
+        {
+            "target": [ 96, 784, 95, 94, 93, 91, 89 ],
+            "history": {
+                "owner": "RUS",
+                "add_core_of": [
+                    "POL", "RUS"
+                ]
+            }
+        },
+        {
+            "target": [ 70, 71, 73, 664 ],
+            "history": {
+                "owner": "SLO",
+                "add_core_of": [
+                    "SLO"
+                ]
+            }
+        },
+        {
+            "target": [ 430 ],
+            "history": {
+                "owner": "BAN",
+                "add_core_of": [
+                    "BAN"
+                ]
+            }
+        },
+        {
+            "target": [ 444, 988, 443, 1012, 445, 440, 987, 442, 787 ],
+            "history": {
+                "owner": "PAK",
+                "add_core_of": [
+                    "PAK"
+                ]
+            }
+        },
+        {
+            "target": [ 787 ],
+            "history": {
+                "owner": "PAK",
+                "add_core_of": [
+                    "PAK", "IND", "KAS"
+                ]
+            }
+        },
+        {
+            "target": [ 441 ],
+            "history": {
+                "owner": "IND",
+                "add_core_of": [
+                    "PAK", "IND", "KAS"
+                ]
+            }
+        },
+        {
+            "target": [ "RAJ" ],
+            "history": {
+                "owner": "IND",
+                "add_core_of": [
+                    "IND"
+                ]
+            }
+        },
+        {
+            "target": [ 387, 388, 381, 380, 382 ],
+            "history": {
+                "owner": "YLS",
+                "add_core_of": [
+                    "USA", "YLS"
+                ]
+            },
+            "propertiesToAdd": {
+                "impassable": "yes"
+            }
+        },
+        {
+            "target": [ 361, 360, 359, 358 ],
+            "history": {
+                "owner": "SGV",
+                "add_core_of": [
+                    "USA", "SGV"
+                ]
+            }
+        },
+        {
+            "target": [ 357 ],
+            "history": {
+                "owner": "CAN",
+                "add_core_of": [
+                    "USA"
+                ]
+            }
+        },
+        {
+            "target": [ 375 ],
+            "history": {
+                "owner": "TEX",
+                "add_core_of": [
+                    "USA", "TEX"
+                ]
+            }
+        },
+        {
+            "target": [ 374, 372, 371, 370, 368, 367, 365, 366, 363, 364, 362 ],
+            "history": {
+                "owner": "CSA",
+                "add_core_of": [
+                    "USA", "CSA"
+                ]
+            }
+        },
+        {
+            "target": [ 393 ],
+            "history": {
+                "owner": "NSF",
+                "add_core_of": [
+                    "USA", "NSF"
+                ]
+            }
+        },
+        {
+            "target": [ 389, 391, 390, 394, 392, 384, 383, 373 ],
+            "history": {
+                "owner": "CGV",
+                "add_core_of": [
+                    "USA", "CGV"
+                ]
+            }
+        },
+        {
+            "target": [ 395, 396, 369, 261, 816 ],
+            "history": {
+                "owner": "CSG",
+                "add_core_of": [
+                    "USA", "CSG"
+                ]
+            }
+        },
+        {
+            "target": [ 385, 378, 379, 377, 376 ],
+            "history": {
+                "owner": "NGV",
+                "add_core_of": [
+                    "USA", "NGV"
+                ]
+            }
+        },
+        {
+            "target": [ 386 ],
+            "history": {
+                "owner": "CSD",
+                "add_core_of": [
+                    "USA", "CSD"
+                ]
+            }
+        }
+    ]
+}

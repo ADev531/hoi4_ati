@@ -1,0 +1,23 @@
+characters = {
+    SGV_norman_schwarzkopf = {
+        portraits = {
+            civilian = {
+                large = GFX_portrait_SGV_norman_schwarzkopf
+            }
+        }
+
+        country_leader = {
+            ideology = military_government
+        }
+    }
+
+    YLS_nothing = {
+        portraits = {
+            
+        }
+
+        country_leader = {
+            ideology = wilderness
+        }
+    }
+}
