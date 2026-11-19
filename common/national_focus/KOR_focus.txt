@@ -1,0 +1,34 @@
+focus_tree = {
+	id = KOR_focus
+
+	country = {
+        factor = 0
+        modifier = {
+            add = 20
+            original_tag = KOR
+			is_debug = yes
+        }
+    }
+
+    focus = {
+		id = KOR_the_hope_of_the_new_millennium
+		icon = GFX_focus_KOR_the_hope_of_the_new_millennium
+
+		x = 8
+		y = 0
+        
+		cost = 1
+
+		ai_will_do = {
+			factor = 100
+		}
+
+		completion_reward = {
+			country_event = kor.1
+
+            hidden_effect = {
+                scoped_play_song = "redsunset"
+            }
+		}
+	}
+}

@@ -1,0 +1,13 @@
+defined_text = {
+    name = GetSupereventTitle
+    text = {
+		
+	}
+}
+
+defined_text = {
+    name = GetSupereventQuote
+    text = {
+		
+	}
+}

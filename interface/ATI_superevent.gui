@@ -1,0 +1,39 @@
+guiTypes = {
+	containerWindowType = {
+		name = "ATI_superevent_window"
+        position = { x = 480 y = 100 }
+        size = { width = 640 height = 480 }
+
+        clipping = no
+        moveable = yes
+
+        background = {
+			name = "Background"	
+			spriteType ="GFX_superevent_bg"
+		}
+
+        instantTextBoxType = {
+			name = "title"
+			position = { x = 34 y = 55 }
+			textureFile = ""
+			font = "hoi_36header"
+			borderSize = {x = 0 y = 0}
+			text = "SUPEREVENT_TITLE"
+			maxWidth = 200
+			maxHeight = 72
+			format = left
+		}
+
+        instantTextBoxType = {
+			name = "quote"
+			position = { x = 365 y = 275 }
+			textureFile = ""
+			font = "hoi_18mbs"
+			borderSize = {x = 0 y = 0}
+			text = "SUPEREVENT_QUOTE"
+			maxWidth = 245
+			maxHeight = 130
+			format = left
+		}
+    }
+}

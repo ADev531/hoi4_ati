@@ -1,0 +1,33 @@
+scripted_gui = {
+    introduction_gui = {
+        window_name = introduction_window
+        context_type = player_context
+
+		visible = {
+            check_variable = {
+                show_introduction = 1
+            }
+		}
+
+        effects = {
+            exit_button_click = {
+                set_variable = {
+                    show_introduction = 0
+                }
+            }
+        }
+    }
+
+    introduction_nation_gui = {
+        window_name = introduction_nation_window
+        context_type = player_context
+
+        parent_window_name = introduction_window
+
+        visible = {
+            check_variable = {
+                show_introduction_nation = 1
+            }
+        }
+    }
+}

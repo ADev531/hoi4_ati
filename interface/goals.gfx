@@ -1,0 +1,17 @@
+spriteTypes = {
+    spriteType = {
+		name = "GFX_goal_unknown"
+		textureFile = "gfx/interface/goals/goal_unknown.dds"
+		legacy_lazy_load = no
+	}
+
+    spriteType = {
+        name = "GFX_focus_KOR_the_hope_of_the_new_millennium"
+        textureFile = "gfx/interface/goals/focus_KOR_the_hope_of_the_new_millennium.dds"
+    }
+
+    spriteType = {
+        name = "GFX_focus_JAP_the_hope_of_the_new_millennium"
+        textureFile = "gfx/interface/goals/focus_JAP_the_hope_of_the_new_millennium.dds"
+    }
+}

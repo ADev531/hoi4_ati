@@ -1,0 +1,93 @@
+guiTypes = {
+    containerWindowType = {
+        name = introduction_window
+        position = { x = 480 y = 100 }
+        size = { width = 1225 height = 728 }
+
+        clipping = no
+        moveable = yes
+
+        background = {
+			name = "Background"
+			quadTextureSprite = "GFX_document_bg"
+		}
+
+        instantTextBoxType = {
+			name = "title"
+			position = { x = 46 y = 14 }
+			textureFile = ""
+			font = "hoi_26mbs"
+			borderSize = {x = 0 y = 0}
+			text = "INTRODUCTION_TITLE"
+			maxWidth = 340
+			maxHeight = 30
+			format = left
+		}
+
+        ButtonType = {
+			name = "exit_button"
+			position = { x = -45 y = 11 }
+			quadTextureSprite ="GFX_classic_button_small"
+			buttonText = "X"
+			buttonFont = "hoi4_typewriter16"
+			Orientation = "UPPER_RIGHT"
+			clicksound = click_close
+			oversound = ui_menu_over
+			shortcut = "ESCAPE"
+		}
+    }
+
+    containerWindowType = {
+        name = introduction_nation_window
+        position = { x = 0 y = 0 }
+        size = { width = 1225 height = 728 }
+
+        instantTextBoxType = {
+			name = "nation_title"
+			position = { x = 36 y = 120 }
+			font = "hoi_36header"
+			borderSize = {x = 0 y = 0}
+            text = "INTRODUCTION_NATION_NAME"
+			maxWidth = 640
+			maxHeight = 36
+			format = left
+			vertical_alignment = center
+		}
+
+        instantTextBoxType = {
+			name = "record_type"
+			position = { x = 38 y = 158 }
+			font = "Arial12"
+			borderSize = {x = 0 y = 0}
+            text = "INTRODUCTION_RECORD_TYPE"
+			maxWidth = 335
+			maxHeight = 36
+			format = left
+			vertical_alignment = center
+		}
+
+		instantTextBoxType = {
+			name = "log_num"
+			position = { x = 38 y = 228 }
+			font = "Arial12"
+			borderSize = {x = 0 y = 0}
+            text = "INTRODUCTION_LOG_HEADER"
+			maxWidth = 335
+			maxHeight = 36
+			format = left
+			vertical_alignment = center
+		}
+
+		instantTextBoxType = {
+			name = "log_body"
+			position = { x = 200 y = 228 }
+			font = "Arial12"
+			borderSize = {x = 0 y = 0}
+            text = "INTRODUCTION_NATION_LOG"
+			maxWidth = 500
+			maxHeight = 36
+			format = left
+			vertical_alignment = center
+		}
+    }
+}

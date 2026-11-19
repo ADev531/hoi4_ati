@@ -1,0 +1,14 @@
+on_actions = {
+    on_startup = {
+        effect = {
+            every_country = {
+                limit = {
+                    is_ai = no
+                }
+
+                set_variable = { show_introduction = 1 }
+                set_variable = { show_introduction_nation = 1 }
+            }
+        }
+    }
+}

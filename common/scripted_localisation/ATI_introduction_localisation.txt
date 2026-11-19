@@ -1,0 +1,19 @@
+defined_text = {
+    name = GetNationLog
+	
+    text = {
+		trigger = {
+			original_tag = RUS
+		}
+
+		localization_key = INTRODUCTION_NATION_RUS_LOG
+	}
+
+	text = {
+		trigger = {
+			has_playable_content = no
+		}
+
+		localization_key = INTRODUCTION_NATION_LOG_CLASSIFIED
+	}
+}
