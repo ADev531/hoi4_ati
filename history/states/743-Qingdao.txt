@@ -10,7 +10,7 @@ state = {
 
 		owner = PRC
 		add_core_of = PRC
-		add_core_of = CHI
+		add_core_of = ROC
 		IF = {
 			limit = {
 				has_dlc = "No Compromise, No Surrender"

@@ -1,15 +1,5 @@
 import { readFileSync, writeFileSync, readdirSync, mkdirSync, rmSync } from "fs";
 
-const keyValueRegex = /([A-Za-z0-9_.]*) *= *([A-Za-z0-9{]*)/;
-const ownerPairRegex = /owner *= *([A-Za-z0-9]*)/;
-const idPairRegex = /id *= *([A-Za-z0-9]*)/;
-const processTargets = JSON.parse(readFileSync("process_targets.json"));
-
-const stateFiles = readdirSync("./states/");
-const statesToProcess = {};
-
-let processedFiles = 0;
-
 /**
  * Clausewitz-ify JSON object.
  * @param {Object} object 
@@ -65,6 +55,20 @@ function clausewitzifyJson(object, level, isMultipleObjectMode) {
 
     return result;
 }
+
+function createEntryRegexWithKey(key, flags = "") {
+    return new RegExp(key + " *= *([A-Za-z0-9]*)", flags);
+}
+
+const keyValueRegex = /([A-Za-z0-9_.]*) *= *([A-Za-z0-9{]*)/;
+const ownerPairRegex = createEntryRegexWithKey("owner");
+const idPairRegex = createEntryRegexWithKey("id");
+
+const processTargets = JSON.parse(readFileSync("process_targets.json"));
+const stateFiles = readdirSync("./states/");
+const statesToProcess = {};
+
+let processedFiles = 0;
 
 rmSync("output", { "recursive": true, "force": true });
 mkdirSync("output");
@@ -143,13 +147,18 @@ stateFiles.forEach(function(file) {
         if (entry.history) {
             content = content.slice(0, historyLoc) + clausewitzifyJson(entry.history, 2, false) + content.slice(historyLoc);
         }
+        else {
+            content = content.slice(0, historyLoc) + orgHistoryStr + content.slice(historyLoc);
+        }
 
         if (entry.propertiesToAdd) {
-            if (!entry.history) {
-                content = content.slice(0, historyLoc) + orgHistoryStr + content.slice(historyLoc);
-            }
-
             content = content.slice(0, propertyAddingLoc) + clausewitzifyJson(entry.propertiesToAdd, 1, false) + content.slice(propertyAddingLoc);
+        }
+
+        if (entry.entriesToRemove) {
+            entry.entriesToRemove.forEach(function(key) {
+                content = content.replaceAll(createEntryRegexWithKey(key, "g"), "");
+            });
         }
 
         flag = true;

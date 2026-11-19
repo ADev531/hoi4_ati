@@ -5,7 +5,7 @@
             "history": {
                 "owner": "PRC",
                 "add_core_of": [
-                    "PRC", "CHI"
+                    "PRC", "ROC"
                 ]
             }
         },
@@ -23,90 +23,74 @@
             "target": [ "SOV" ],
             "history": {
                 "owner": "RUS",
-                "add_core_of": [
-                    "RUS"
-                ]
+                "add_core_of": "RUS"
             }
         },
         {
             "target": [ 119 ],
             "history": {
                 "owner": "IRE",
-                "add_core_of": [
-                    "IRE"
-                ]
+                "add_core_of": "IRE"
             }
         },
         {
             "target": [ 133, 121, 136, 120 ],
             "history": {
                 "owner": "SCO",
-                "add_core_of": [
-                    "SCO"
-                ]
+                "add_core_of": "SCO"
             }
         },
         {
             "target": [ 122 ],
             "history": {
                 "owner": "WLS",
-                "add_core_of": [
-                    "WLS"
-                ]
+                "add_core_of": "WLS"
             }
         },
         {
             "target": [ 5, 63, 66, 67, 68 ],
             "history": {
                 "owner": "POL",
-                "add_core_of": [
-                    "POL"
-                ]
+                "add_core_of": "POL"
             }
         },
         {
             "target": [ 763 ],
             "history": {
                 "owner": "RUS",
-                "add_core_of": [
-                    "GER", "POL", "RUS"
+                "add_core_of": "RUS",
+                "add_claim_by": [
+                    "GER", "POL"
                 ]
             }
         },
         {
-            "target": [ 96, 784, 95, 94, 93, 91, 89 ],
+            "target": [ 96, 95, 94, 93, 91, 89 ],
             "history": {
                 "owner": "RUS",
-                "add_core_of": [
-                    "POL", "RUS"
-                ]
+                "add_core_of": "RUS",
+                "add_claim_by": "POL"
             }
         },
         {
             "target": [ 70, 71, 73, 664 ],
             "history": {
                 "owner": "SLO",
-                "add_core_of": [
-                    "SLO"
-                ]
+                "add_core_of": "SLO"
             }
         },
         {
             "target": [ 430 ],
             "history": {
                 "owner": "BAN",
-                "add_core_of": [
-                    "BAN"
-                ]
+                "add_core_of": "BAN"
             }
         },
         {
             "target": [ 444, 988, 443, 1012, 445, 440, 987, 442, 787 ],
             "history": {
                 "owner": "PAK",
-                "add_core_of": [
-                    "PAK"
-                ]
+                "add_core_of": "PAK"
             }
         },
         {
@@ -161,9 +145,7 @@
             "target": [ 357 ],
             "history": {
                 "owner": "CAN",
-                "add_core_of": [
-                    "USA"
-                ]
+                "add_core_of": "USA"
             }
         },
         {
@@ -226,6 +208,156 @@
                 "owner": "CSD",
                 "add_core_of": [
                     "USA", "CSD"
+                ]
+            }
+        },
+        {
+            "target": [ 331, 332 ],
+            "history": {
+                "owner": "CAN",
+                "add_core_of": "CAN"
+            }
+        },
+        {
+            "target": [ 101 ],
+            "history": {
+                "owner": "GRN",
+                "add_core_of": "GRN"
+            }
+        },
+        {
+            "target": [ 784 ],
+            "history": {
+                "owner": "LIT",
+                "add_core_of": "LIT"
+            }
+        },
+        {
+            "target": [ 91, 93, 89, 201, 199, 202, 198, 192, 200, 193, 203, 834, 197, 225, 259, 226, 196, 240, 221, 227, 228 ],
+            "history": {
+                "owner": "UKR",
+                "add_core_of": "UKR"
+            }
+        },
+        {
+            "target": [ 137 ],
+            "history": {
+                "owner": "UKR",
+                "add_core_of": "UKR",
+                "add_claim_by": "RUS"
+            }
+        },
+        {
+            "target": [ 95, 94, 96, 206, 204, 194, 207, 241 ],
+            "history": {
+                "owner": "BLR",
+                "add_core_of": "BLR"
+            }
+        },
+        {
+            "target": [ 537 ],
+            "history": {
+                "owner": "RUS",
+                "add_core_of": [
+                    "JAP", "RUS"
+                ]
+            }
+        },
+        {
+            "target": [ 671, 1017, 286, 1066 ],
+            "history": {
+                "owner": "VIN",
+                "add_core_of": [
+                    "VIN"
+                ]
+            }
+        },
+        {
+            "target": [ 524 ],
+            "history": {
+                "owner": "ROC",
+                "add_core_of": [
+                    "ROC", "PRC"
+                ]
+            }
+        },
+        {
+            "target": [ 146, 722 ],
+            "history": {
+                "owner": "RUS",
+                "add_core_of": [
+                    "FIN", "RUS"
+                ]
+            }
+        },
+        {
+            "target": [ 51, 42, 978 ],
+            "entriesToRemove": [ "set_demilitarized_zone" ]
+        },
+        {
+            "target": [ 670, 1068, 1069 ],
+            "history": {
+                "owner": "LAO",
+                "add_core_of": "LAO"
+            }
+        },
+        {
+            "target": [ 741, 1067 ],
+            "history": {
+                "owner": "CAM",
+                "add_core_of": "CAM"
+            }
+        },
+        {
+            "target": [ 459, 460, 513, 514 ],
+            "history": {
+                "owner": "ALG",
+                "add_core_of": "ALG"
+            }
+        },
+        {
+            "target": [ 458, 665 ],
+            "history": {
+                "owner": "TUN",
+                "add_core_of": "TUN"
+            }
+        },
+        {
+            "target": [ 290, 461, 462 ],
+            "history": {
+                "owner": "MOR",
+                "add_core_of": "MOR"
+            }
+        },
+        {
+            "target": [ 448, 449, 450, 451, 661, 662, 663, 273 ],
+            "history": {
+                "owner": "LBA",
+                "add_core_of": "LBA"
+            }
+        },
+        {
+            "target": [ 453, 446, 452, 447, 907, 552, 456, 457 ],
+            "history": {
+                "owner": "EGY",
+                "add_core_of": "EGY"
+            }
+        },
+        {
+            "target": [ 525, 1029, 1031, 1030 ],
+            "history": {
+                "owner": "KOR",
+                "add_core_of": [
+                    "KOR", "PRK"
+                ]
+            }
+        },
+        {
+            "target": [ 527, 1028, 1082 ],
+            "history": {
+                "owner": "PRK",
+                "add_core_of": [
+                    "KOR", "PRK"
                 ]
             }
         }

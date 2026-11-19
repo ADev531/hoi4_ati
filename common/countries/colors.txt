@@ -141,7 +141,7 @@ CAN = {
 	color = rgb { 233  59  59 }
 	color_ui = rgb { 155 62 51 }
 }
-CHI = {
+ROC = {
 	color = rgb { 40 40 140 }
 	color_ui = rgb { 40 40 140 }
 }
@@ -298,7 +298,7 @@ SLO = {
 	color = rgb { 158  161  188 }
 	color_ui = rgb { 255 255 255 }
 }
-RAJ = {
+IND = {
 	color = rgb { 226  135  40 }
 	color_ui = rgb { 226  135  40 }
 }

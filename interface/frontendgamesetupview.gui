@@ -661,7 +661,7 @@ guiTypes = {
 
 		OverlappingElementsBoxType = {
 			name = "filters"
-			position = { x = 8 y = 60 }
+			position = { x = 8 y = 55 }
 			size = { x = 1181 y = 32 }
 			format = center
 			spacing = 14.0
@@ -701,20 +701,9 @@ guiTypes = {
 			}
 		}
 
-		instantTextBoxType = {
-			name = "info_title"
-			position = { x = 595 y = 118 }
-			font = "hoi_22mbs"
-			borderSize = {x = 0 y = 0}
-			text = "FE_COUNTRY_INFO_TITLE"
-			maxWidth = 200
-			maxHeight = 30
-			format = centre
-		}
-
 		containerWindowType = {
 			name = "info"
-			position = { x = 595 y = 148 }
+			position = { x = 595 y = 135 }
 
 			instantTextBoxType = {
 				name = "leader_label"
@@ -843,7 +832,7 @@ guiTypes = {
 
 		containerWindowType = {
 			name = "spirit"
-			position = { x = 810 y = 192 }
+			position = { x = 815 y = 192 }
 
 			iconType ={
 				name ="pol_faction_icon"
@@ -1953,15 +1942,9 @@ guiTypes = {
 				size = { width=340 height =128}
 				clipping = no
 
-				iconType ={
-					name ="menu_top_date_bg"
-					spriteType = "GFX_menu_top_bg_bg"
-					position = { x= -196 y = 54 }
-				}
-
 				instantTextBoxType = {
 					name = "date"
-					position = { x = -184 y = 65 }
+					position = { x = -184 y = 75 }
 					font = "hoi_24header"
 					borderSize = {x = 4 y = 4}
 					text = "Pikku Saippuakauppias Itkee!!"
@@ -1972,7 +1955,7 @@ guiTypes = {
 
 				instantTextBoxType = {
 					name = "name"
-					position = { x = -184 y = 85 }
+					position = { x = -184 y = 100 }
 					font = "hoi_24header"
 					borderSize = {x = 4 y = 4}
 					text = "Pikku Saippuakauppias Itkee!!"
@@ -1980,16 +1963,6 @@ guiTypes = {
 					maxHeight = 32
 					format = centre
 					fixedsize = yes
-				}
-
-				ButtonType = {
-					name = "scenario_button"
-					position = { x = -135 y = 115 }
-					quadTextureSprite ="GFX_button_261x34"
-					buttonText = "FE_CHANGE_SCENARIO"
-					buttonFont = "hoi_20b"
-					clicksound = click_ok
-					shortcut = "c"
 				}
 
 				# 1st BUTTON (BIG)

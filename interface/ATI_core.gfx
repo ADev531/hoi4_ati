@@ -12,4 +12,9 @@ spriteTypes = {
 		noOfFrames = 2
 		effectFile = "gfx/FX/buttonstate.lua"
 	}
+
+	spriteType = {
+        name = GFX_document_bg
+        textureFile = "gfx/interface/document_bg.dds"
+    }
 }

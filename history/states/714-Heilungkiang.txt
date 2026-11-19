@@ -6,7 +6,7 @@ state={
 
 		owner = PRC
 		add_core_of = PRC
-		add_core_of = CHI
+		add_core_of = ROC
 
 		victory_points = {
 			12485 1 # Ulanhot

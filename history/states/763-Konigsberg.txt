@@ -7,9 +7,9 @@ state = {
 	history = {
 
 		owner = RUS
-		add_core_of = GER
-		add_core_of = POL
 		add_core_of = RUS
+		add_claim_by = GER
+		add_claim_by = POL
 		
 		victory_points = {
 			6332 10 # Königsberg

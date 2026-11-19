@@ -9,9 +9,8 @@ state={
 		victory_points = {
 			406 1
 		}
-		owner = RUS
-		add_core_of = POL
-		add_core_of = RUS
+		owner = BLR
+		add_core_of = BLR
 		buildings = {
 			infrastructure = 2
 		}

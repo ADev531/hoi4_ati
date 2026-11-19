@@ -7,8 +7,9 @@ state = {
 
 	history = {
 
-		owner = RUS
-		add_core_of = RUS
+		owner = UKR
+		add_core_of = UKR
+		add_claim_by = RUS
 
 		victory_points = {
 			3686 20 # Sevastopol

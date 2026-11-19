@@ -14,7 +14,7 @@ state = {
 		owner = GER
 		add_core_of = GER
 		add_core_of = WUR
-		set_demilitarized_zone = yes
+		
 
 		victory_points = {
 			3530 10 #Karlsruhe
