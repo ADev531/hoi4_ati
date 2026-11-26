@@ -5,6 +5,7 @@
   NATIONAL_FOCUS_EXCLUSIVE_INFO_DESC: "Mutually exclusive with"
   NATIONAL_FOCUS_EXCLUSIVE_INFO_ENTRY: "$FOCUS|Y$"
   NATIONAL_FOCUS_NO_CURRENT_EFFECT: "This focus currently has no effect. Changes in the world situation may affect this."
+  
   apply_integration_effects_retroactively: "\nThis will be applied §Hretroactively§! to all states upon which this decision has been taken previously."
   continuous_naval_production: "Naval Production"
   continuous_naval_production_desc: "By focusing resources on our shipyards and exempting skilled shipbuilders from military service, we can dramatically reduce production time for ships."
@@ -28,7 +29,15 @@
   continuous_special_facility_desc: "We have the opportunity to improve our research facilities to host more scientists to find the new breakthrough that can change our future warfare."
   subject_autonomy_mod_tt: "Autonomy in subjects: §G-0.5§!"
   unlocks_decision: "Unlocks Decision: "
+
   KOR_focus: "Republic of Korea National Focus"
   KOR_the_hope_of_the_new_millennium: "The Hope of the New Millennium"
   JAP_focus: "Japan National Focus"
   JAP_the_hope_of_the_new_millennium: "The Hope of the New Millennium"
+
+  SAF_focus: "South Africa National Focus"
+  SAF_independence_from_the_company: "Independence from the Company"
+  SAF_will_be_independent_from_the_company: "§GWe will gain independence from the Southern Inc.§!"
+  SAF_did_you_think_that_its_possible: "§RDid you really think that it's possible?§!"
+  SAF_obedience_to_the_company: "Obedience to the Company"
+  SAF_the_duty_as_a_country: "The Duty as a Country"

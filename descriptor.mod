@@ -6,7 +6,7 @@ tags={
 
 name="After The Impact"
 picture="thumbnail.png"
-supported_version="1.19.*"
+supported_version="1.20.*"
 
 replace_path="events"
 replace_path="common/bookmarks"
@@ -20,6 +20,8 @@ replace_path="common/on_actions"
 replace_path="common/national_focus"
 replace_path="common/ai_strategy"
 replace_path="common/ai_strategy_plans"
+replace_path="common/ai_templates"
+replace_path="common/dynamic_modifiers"
 replace_path="common/military_industrial_organization"
 replace_path="common/military_industrial_organization/organizations"
 replace_path="gfx/loadingscreens"

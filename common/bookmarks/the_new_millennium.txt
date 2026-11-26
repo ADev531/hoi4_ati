@@ -109,6 +109,111 @@ bookmarks = {
 			}
 		}
 
+		SCO = {
+			history = RUS_GATHERING_STORM_DESC
+			ideology = authoritarian_conservatism
+
+			minor = yes
+
+			ideas = {
+				
+			}
+
+			focuses = {
+				
+			}
+		}
+
+		WLS = {
+			history = RUS_GATHERING_STORM_DESC
+			ideology = authoritarian_conservatism
+
+			minor = yes
+
+			ideas = {
+				
+			}
+
+			focuses = {
+				
+			}
+		}
+
+		IRE = {
+			history = RUS_GATHERING_STORM_DESC
+			ideology = authoritarian_conservatism
+
+			minor = yes
+
+			ideas = {
+				
+			}
+
+			focuses = {
+				
+			}
+		}
+
+		SAF = {
+			history = RUS_GATHERING_STORM_DESC
+			ideology = authoritarian_conservatism
+
+			minor = yes
+
+			ideas = {
+				
+			}
+
+			focuses = {
+				
+			}
+		}
+
+		UKR = {
+			history = RUS_GATHERING_STORM_DESC
+			ideology = authoritarian_conservatism
+
+			minor = yes
+
+			ideas = {
+				
+			}
+
+			focuses = {
+				
+			}
+		}
+
+		ROC = {
+			history = RUS_GATHERING_STORM_DESC
+			ideology = authoritarian_conservatism
+
+			minor = yes
+
+			ideas = {
+				
+			}
+
+			focuses = {
+				
+			}
+		}
+
+		PRK = {
+			history = RUS_GATHERING_STORM_DESC
+			ideology = authoritarian_conservatism
+
+			minor = yes
+
+			ideas = {
+				
+			}
+
+			focuses = {
+				
+			}
+		}
+
 		effect = {
 			randomize_weather = 22345
 		}

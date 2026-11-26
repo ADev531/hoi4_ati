@@ -18,11 +18,7 @@ focus_tree = {
 		y = 0
         
 		cost = 1
-
-		ai_will_do = {
-			factor = 100
-		}
-
+		
 		completion_reward = {
 			country_event = kor.1
 

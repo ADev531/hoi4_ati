@@ -1,0 +1,131 @@
+focus_tree = {
+	id = SAF_focus
+
+	country = {
+        factor = 0
+        modifier = {
+            add = 20
+            original_tag = SAF
+			is_debug = yes
+        }
+    }
+
+    focus = {
+        id = SAF_independence_from_the_company
+        icon = {
+            GFX_focus_SAF_independence_from_the_company = {
+                check_variable = { independence_focus_cancelled < 1 }
+            }
+            GFX_focus_SAF_independence_from_the_company_aborted = yes
+        }
+
+        x = 6
+        y = 0
+
+        cost = 5
+        cancel_if_invalid = yes
+
+        allow_branch = {
+            NOT = {
+                has_completed_focus = SAF_obedience_to_the_company
+                has_completed_focus = SAF_the_duty_as_a_country
+            }
+        }
+
+        available = {
+            check_variable = { independence_focus_cancelled < 1 }
+        }
+
+        select_effect = {
+            country_event = {
+                id = SAP.1
+                days = 20
+                random_days = 12
+                random_hours = 12
+            }
+        }
+
+        completion_reward = {
+            if = {
+                limit = {
+                    check_variable = { independence_focus_cancelled < 1 }
+                }
+
+                custom_effect_tooltip = SAF_will_be_independent_from_the_company
+            }
+            else = {
+                custom_effect_tooltip = SAF_did_you_think_that_its_possible
+            }
+        }
+    }
+
+    focus = {
+        id = SAF_obedience_to_the_company
+        icon = GFX_focus_SAF_obedience_to_the_company
+
+        relative_position_id = SAF_independence_from_the_company
+        x = -1.5
+        y = 1
+
+        offset = {
+            trigger = {
+                has_completed_focus = SAF_obedience_to_the_company
+            }
+
+            x = 1.5
+            y = -1
+        }
+
+        cost = 1
+
+        allow_branch = {
+            AND = {
+                check_variable = { independence_focus_cancelled > 0 }
+                NOT = {
+                    has_completed_focus = SAF_the_duty_as_a_country
+                }
+            }
+        }
+
+        mutually_exclusive = { focus = SAF_the_duty_as_a_country }
+
+        completion_reward = {
+            mark_focus_tree_layout_dirty = yes
+        }
+    }
+
+    focus = {
+        id = SAF_the_duty_as_a_country
+        icon = GFX_focus_SAF_obedience_to_the_company
+
+        relative_position_id = SAF_independence_from_the_company
+        x = 1.5
+        y = 1
+
+        offset = {
+            trigger = {
+                has_completed_focus = SAF_the_duty_as_a_country
+            }
+            
+            x = -1.5
+            y = -1
+        }
+
+        cost = 1
+
+        allow_branch = {
+            AND = {
+                check_variable = { independence_focus_cancelled > 0 }
+                NOT = {
+                    has_completed_focus = SAF_obedience_to_the_company
+                }
+            }
+        }
+
+        mutually_exclusive = { focus = SAF_obedience_to_the_company }
+
+        completion_reward = {
+            mark_focus_tree_layout_dirty = yes
+        }
+    }
+}

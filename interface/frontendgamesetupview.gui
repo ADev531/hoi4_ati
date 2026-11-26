@@ -632,8 +632,8 @@ guiTypes = {
 
 		ButtonType = {
 			name = "select_button"
-			position = { x = -100 y = -45 }
-			quadTextureSprite ="GFX_classic_button"
+			position = { x = -105 y = -45 }
+			quadTextureSprite ="GFX_ATI_button"
 			buttonText = "FE_OPEN"
 			buttonFont = "hoi_18mbs"
 			Orientation = "LOWER_RIGHT"

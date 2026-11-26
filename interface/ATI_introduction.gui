@@ -27,7 +27,7 @@ guiTypes = {
         ButtonType = {
 			name = "exit_button"
 			position = { x = -45 y = 11 }
-			quadTextureSprite ="GFX_classic_button_small"
+			quadTextureSprite ="GFX_ATI_button_small"
 			buttonText = "X"
 			buttonFont = "hoi4_typewriter16"
 			Orientation = "UPPER_RIGHT"
@@ -44,8 +44,8 @@ guiTypes = {
 
         instantTextBoxType = {
 			name = "nation_title"
-			position = { x = 36 y = 120 }
-			font = "hoi_36header"
+			position = { x = 36 y = 110 }
+			font = "hoi_16mbs"
 			borderSize = {x = 0 y = 0}
             text = "INTRODUCTION_NATION_NAME"
 			maxWidth = 640
@@ -56,36 +56,36 @@ guiTypes = {
 
         instantTextBoxType = {
 			name = "record_type"
-			position = { x = 38 y = 158 }
-			font = "Arial12"
+			position = { x = 36 y = 145 }
+			font = "hoi_16mbs"
 			borderSize = {x = 0 y = 0}
             text = "INTRODUCTION_RECORD_TYPE"
 			maxWidth = 335
-			maxHeight = 36
+			maxHeight = 16
 			format = left
 			vertical_alignment = center
 		}
 
 		instantTextBoxType = {
 			name = "log_num"
-			position = { x = 38 y = 228 }
-			font = "Arial12"
+			position = { x = 36 y = 180 }
+			font = "hoi_16mbs"
 			borderSize = {x = 0 y = 0}
             text = "INTRODUCTION_LOG_HEADER"
 			maxWidth = 335
-			maxHeight = 36
+			maxHeight = 16
 			format = left
 			vertical_alignment = center
 		}
 
 		instantTextBoxType = {
 			name = "log_body"
-			position = { x = 200 y = 228 }
-			font = "Arial12"
+			position = { x = 36 y = 200 }
+			font = "hoi_16mbs"
 			borderSize = {x = 0 y = 0}
             text = "INTRODUCTION_NATION_LOG"
 			maxWidth = 500
-			maxHeight = 36
+			maxHeight = 16
 			format = left
 			vertical_alignment = center
 		}

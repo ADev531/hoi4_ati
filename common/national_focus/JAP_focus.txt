@@ -19,10 +19,6 @@ focus_tree = {
         
 		cost = 1
 
-		ai_will_do = {
-			factor = 100
-		}
-
 		completion_reward = {
 			country_event = jap.1
 

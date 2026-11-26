@@ -1,0 +1,16 @@
+scripted_gui = {
+    superevent_gui = {
+        window_name = superevent_window
+        context_type = player_context
+
+		visible = {
+            has_variable = superevent
+		}
+
+        effects = {
+            option_button_click = {
+                clear_variable = superevent
+            }
+        }
+    }
+}

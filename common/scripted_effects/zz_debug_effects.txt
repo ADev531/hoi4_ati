@@ -338,3 +338,9 @@ d_add_subsidies_second = {
 		seller_tags = {SWE FRA}
 	}
 }
+
+d_show_test_superevent = {
+	set_variable = {
+		superevent = 0
+	}
+}

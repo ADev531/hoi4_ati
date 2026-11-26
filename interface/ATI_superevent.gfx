@@ -3,4 +3,9 @@ spriteTypes = {
         name = GFX_superevent_bg
         textureFile = "gfx/interface/superevent_bg.dds"
     }
+
+    spriteType = {
+        name = GFX_superevent_test
+        textureFile = "gfx/interface/superevents/test_superevent.dds"
+    }
 }

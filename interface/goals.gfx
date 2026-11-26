@@ -1,17 +1,99 @@
 spriteTypes = {
+    #### Generic continuous goal icons
+
+	spriteType = {
+        name = GFX_goal_continuous_air_production
+        textureFile = "gfx/interface/goals/goal_continuous_air_production.dds"			
+	}	
+	
+	spriteType = {
+        name = GFX_goal_continuous_non_factory_construct
+        textureFile = "gfx/interface/goals/goal_continuous_non_factory_construct.dds"			
+	}	
+	
+	spriteType = {
+        name = GFX_goal_continuous_reduce_training_time
+        textureFile = "gfx/interface/goals/goal_continuous_reduce_training_time.dds"			
+	}	
+	
+	spriteType = {
+        name = GFX_goal_continuous_boost_freedom
+        textureFile = "gfx/interface/goals/goal_continuous_boost_freedom.dds"			
+	}	
+	
+	spriteType = {
+        name = GFX_goal_continuous_suppression
+        textureFile = "gfx/interface/goals/goal_continuous_suppression.dds"			
+	}	
+	
+	spriteType = {
+        name = GFX_goal_continuous_restrict_freedom
+        textureFile = "gfx/interface/goals/goal_continuous_restrict_freedom.dds"			
+	}	
+	
+	spriteType = {
+        name = GFX_goal_continuous_def_against_influence
+        textureFile = "gfx/interface/goals/goal_continuous_def_against_influence.dds"			
+	}		
+	
+	spriteType = {
+        name = GFX_goal_continuous_research
+        textureFile = "gfx/interface/goals/goal_continuous_research.dds"			
+	}	
+	
+	spriteType = {
+        name = GFX_goal_continuous_increase_nu
+        textureFile = "gfx/interface/goals/goal_continuous_increase_nu.dds"			
+	}	
+	
+	spriteType = {
+        name = GFX_goal_continuous_repairments
+        textureFile = "gfx/interface/goals/goal_continuous_repairments.dds"			
+	}	
+	
+	spriteType = {
+        name = GFX_goal_continuous_naval_production
+        textureFile = "gfx/interface/goals/goal_continuous_naval_production.dds"			
+	}
+	
+	spriteType = {
+        name = GFX_goal_continuous_armor_production
+        textureFile = "gfx/interface/goals/goal_continuous_armor_production.dds"
+	}
+
+    ### Unknown Goal
+
     spriteType = {
-		name = "GFX_goal_unknown"
+		name = GFX_goal_unknown
 		textureFile = "gfx/interface/goals/goal_unknown.dds"
 		legacy_lazy_load = no
 	}
 
+    ### HNM focuses
+
     spriteType = {
-        name = "GFX_focus_KOR_the_hope_of_the_new_millennium"
+        name = GFX_focus_KOR_the_hope_of_the_new_millennium
         textureFile = "gfx/interface/goals/focus_KOR_the_hope_of_the_new_millennium.dds"
     }
 
     spriteType = {
-        name = "GFX_focus_JAP_the_hope_of_the_new_millennium"
+        name = GFX_focus_JAP_the_hope_of_the_new_millennium
         textureFile = "gfx/interface/goals/focus_JAP_the_hope_of_the_new_millennium.dds"
+    }
+
+    ### SAP focuses
+
+    spriteType = {
+        name = GFX_focus_SAF_independence_from_the_company
+        textureFile = "gfx/interface/goals/focus_SAF_independence_from_the_company.dds"
+    }
+
+    frameAnimatedSpriteType = {
+        name = GFX_focus_SAF_independence_from_the_company_aborted
+        textureFile = "gfx/interface/goals/focus_SAF_independence_from_the_company_aborted.dds"
+        noOfFrames = 15
+		animation_rate_fps = 15
+		looping = yes
+		play_on_show = yes
     }
 }

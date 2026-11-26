@@ -1,39 +1,58 @@
 guiTypes = {
 	containerWindowType = {
-		name = "ATI_superevent_window"
-        position = { x = 480 y = 100 }
-        size = { width = 640 height = 480 }
-
+		name = superevent_window
+        position = { x = 0 y = 0 }
+        size = { width = 960 height = 720 }
+		Orientation = center
+		Origo = center
         clipping = no
-        moveable = yes
 
-        background = {
-			name = "Background"	
-			spriteType ="GFX_superevent_bg"
+		iconType = {
+			name = superevent_test 
+			spriteType = GFX_superevent_test 
+			position = { x=0 y = 0 }
+		}
+
+        iconType = {
+			name = Background	
+			spriteType = GFX_superevent_bg
+			position = { x=0 y = 0 }
 		}
 
         instantTextBoxType = {
-			name = "title"
-			position = { x = 34 y = 55 }
-			textureFile = ""
-			font = "hoi_36header"
+			name = title
+			position = { x = -170 y = 20  }
+			Orientation = CENTER_UP
+			font = hoi_30header
 			borderSize = {x = 0 y = 0}
-			text = "SUPEREVENT_TITLE"
-			maxWidth = 200
-			maxHeight = 72
-			format = left
+			text = SUPEREVENT_TITLE
+			maxWidth = 340
+			maxHeight = 30
+			format = center
 		}
 
         instantTextBoxType = {
-			name = "quote"
-			position = { x = 365 y = 275 }
-			textureFile = ""
-			font = "hoi_18mbs"
+			name = quote
+			position = { x = -420 y = -250 }
+			Orientation = LOWER_RIGHT
+			font = hoi_18mbs
 			borderSize = {x = 0 y = 0}
-			text = "SUPEREVENT_QUOTE"
-			maxWidth = 245
+			text = SUPEREVENT_QUOTE
+			maxWidth = 300
 			maxHeight = 130
 			format = left
+		}
+
+		ButtonType = {
+			name = option_button
+			position = { x = -245 y = -85 }
+			quadTextureSprite = GFX_ATI_option_button
+			buttonText = SUPEREVENT_OPTION
+			buttonFont = hoi_16mbs
+			Orientation = LOWER_RIGHT
+			clicksound = click_close
+			oversound = ui_menu_over
+			shortcut = RETURN
 		}
     }
 }

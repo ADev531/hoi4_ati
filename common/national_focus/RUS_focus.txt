@@ -1,0 +1,30 @@
+focus_tree = {
+	id = RUS_focus
+
+	country = {
+        factor = 0
+        modifier = {
+            add = 20
+            original_tag = RUS
+			is_debug = yes
+        }
+    }
+
+    focus = {
+		id = RUS_white_yard
+		icon = GFX_focus_KOR_the_hope_of_the_new_millennium
+
+		x = 8
+		y = 0
+        
+		cost = 1
+		
+		completion_reward = {
+			country_event = kor.1
+
+            hidden_effect = {
+                scoped_play_song = "redsunset"
+            }
+		}
+	}
+}

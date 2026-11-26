@@ -1,9 +1,13 @@
-spriteTypes = {	
+spriteTypes = {
+	### Unknown Goal
+
 	spriteType = {
 		name = "GFX__shine"
 		texturefile = "gfx/interface/goals/goal_unknown.dds"
         effectFile = "gfx/FX/buttonstate.lua"
 
+		legacy_lazy_load = no
+
 		animation = {
 			animationmaskfile = "gfx/interface/goals/goal_unknown.dds"
 			animationtexturefile = "gfx/interface/goals/shine_overlay.dds" 	# <- the animated file
@@ -29,14 +33,16 @@ spriteTypes = {
 			animationrotationoffset = { x = 0.0 y = 0.0 }
 			animationtexturescale = { x = 1.0 y = 1.0 } 
 		}
-
-		legacy_lazy_load = no
 	}
+
+	### HNM focuses
 
     spriteType = {
 		name = "GFX_focus_KOR_the_hope_of_the_new_millennium_shine"
 		texturefile = "gfx/interface/goals/focus_KOR_the_hope_of_the_new_millennium.dds"
 		effectFile = "gfx/FX/buttonstate.lua"
+		
+		legacy_lazy_load = no
 
 		animation = {
 			animationmaskfile = "gfx/interface/goals/focus_KOR_the_hope_of_the_new_millennium.dds"			
@@ -63,8 +69,6 @@ spriteTypes = {
 			animationrotationoffset = { x = 0.0 y = 0.0 }
 			animationtexturescale = { x = 1.0 y = 1.0 } 
 		}
-
-		legacy_lazy_load = no
 	}
 
     spriteType = {
@@ -72,6 +76,8 @@ spriteTypes = {
 		texturefile = "gfx/interface/goals/focus_JAP_the_hope_of_the_new_millennium.dds"
 		effectFile = "gfx/FX/buttonstate.lua"
 
+		legacy_lazy_load = no
+
 		animation = {
 			animationmaskfile = "gfx/interface/goals/focus_JAP_the_hope_of_the_new_millennium.dds"			
 			animationtexturefile = "gfx/interface/goals/shine_overlay.dds" 	# <- the animated file
@@ -97,7 +103,41 @@ spriteTypes = {
 			animationrotationoffset = { x = 0.0 y = 0.0 }
 			animationtexturescale = { x = 1.0 y = 1.0 } 
 		}
-        
+	}
+
+	### SAP focuses
+
+	spriteType = {
+		name = "GFX_focus_SAF_independence_from_the_company_shine"
+		texturefile = "gfx/interface/goals/focus_SAF_independence_from_the_company.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+
 		legacy_lazy_load = no
+
+		animation = {
+			animationmaskfile = "gfx/interface/goals/focus_SAF_independence_from_the_company.dds"			
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds" 	# <- the animated file
+			animationrotation = -90.0		# -90 clockwise 90 counterclockwise(by default)
+			animationlooping = no			# yes or no ;)
+			animationtime = 0.75				# in seconds
+			animationdelay = 0			# in seconds
+			animationblendmode = "add"       #add, multiply, overlay
+			animationtype = "scrolling"      #scrolling, rotating, pulsing
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		}
+
+		animation = {
+			animationmaskfile = "gfx/interface/goals/focus_SAF_independence_from_the_company.dds"			
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds" 	# <- the animated file
+			animationrotation = 90.0		# -90 clockwise 90 counterclockwise(by default)
+			animationlooping = no			# yes or no ;)
+			animationtime = 0.75				# in seconds
+			animationdelay = 0			# in seconds
+			animationblendmode = "add"       #add, multiply, overlay
+			animationtype = "scrolling"      #scrolling, rotating, pulsing
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		}
 	}
 }

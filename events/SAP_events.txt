@@ -1,0 +1,18 @@
+add_namespace = SAP
+
+country_event = {
+    id = SAP.1
+
+    fire_only_once = yes
+    is_triggered_only = yes
+    hidden = yes
+
+    trigger = {
+		tag = SAF
+	}
+
+    immediate = {
+        set_variable = { independence_focus_cancelled = 1 }
+        mark_focus_tree_layout_dirty = yes
+    }
+}
