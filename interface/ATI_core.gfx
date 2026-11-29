@@ -7,13 +7,6 @@ spriteTypes = {
 	}
 
 	textSpriteType = {
-		name = "GFX_ATI_option_button"
-		texturefile = "gfx/interface/btn_option.dds"
-		noOfFrames = 2
-		effectFile = "gfx/FX/buttonstate.lua"
-	}
-
-	textSpriteType = {
 		name = "GFX_ATI_button_small"
 		texturefile = "gfx/interface/btn_mini.dds"
 		noOfFrames = 2

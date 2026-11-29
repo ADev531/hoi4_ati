@@ -2,7 +2,7 @@ guiTypes = {
 	containerWindowType = {
 		name = superevent_window
         position = { x = 0 y = 0 }
-        size = { width = 960 height = 720 }
+        size = { width = 960 height = 540 }
 		Orientation = center
 		Origo = center
         clipping = no
@@ -21,35 +21,35 @@ guiTypes = {
 
         instantTextBoxType = {
 			name = title
-			position = { x = -170 y = 20  }
-			Orientation = CENTER_UP
-			font = hoi_30header
+			position = { x = 12 y = 8 }
+			Orientation = UPPER_LEFT
+			font = hoi_26
 			borderSize = {x = 0 y = 0}
 			text = SUPEREVENT_TITLE
 			maxWidth = 340
-			maxHeight = 30
-			format = center
+			maxHeight = 26
+			format = left
 		}
 
         instantTextBoxType = {
 			name = quote
-			position = { x = -420 y = -250 }
-			Orientation = LOWER_RIGHT
+			position = { x = -150 y = -215 }
+			Orientation = CENTER_DOWN
 			font = hoi_18mbs
 			borderSize = {x = 0 y = 0}
 			text = SUPEREVENT_QUOTE
 			maxWidth = 300
 			maxHeight = 130
-			format = left
+			format = center
 		}
 
 		ButtonType = {
 			name = option_button
-			position = { x = -245 y = -85 }
-			quadTextureSprite = GFX_ATI_option_button
+			position = { x = -178 y = -48 }
+			quadTextureSprite = GFX_superevent_btn
 			buttonText = SUPEREVENT_OPTION
 			buttonFont = hoi_16mbs
-			Orientation = LOWER_RIGHT
+			Orientation = CENTER_DOWN
 			clicksound = click_close
 			oversound = ui_menu_over
 			shortcut = RETURN

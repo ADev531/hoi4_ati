@@ -1,13 +1,47 @@
 defined_text = {
     name = GetSupereventTitle
+    
     text = {
-		
+		trigger = {
+            check_variable = {
+                var = superevent
+                value = 0
+                compare = equals
+            }
+        }
+
+        localization_key = TEST_SUPEREVENT_TITLE
 	}
 }
 
 defined_text = {
     name = GetSupereventQuote
+
     text = {
-		
+		trigger = {
+            check_variable = {
+                var = superevent
+                value = 0
+                compare = equals
+            }
+        }
+
+        localization_key = TEST_SUPEREVENT_QUOTE
+	}
+}
+
+defined_text = {
+    name = GetSupereventOption
+
+    text = {
+		trigger = {
+            check_variable = {
+                var = superevent
+                value = 0
+                compare = equals
+            }
+        }
+
+        localization_key = TEST_SUPEREVENT_OPTION 
 	}
 }

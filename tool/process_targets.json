@@ -73,13 +73,6 @@
             }
         },
         {
-            "target": [ 70, 71, 73, 664 ],
-            "history": {
-                "owner": "SLO",
-                "add_core_of": "SLO"
-            }
-        },
-        {
             "target": [ 430 ],
             "history": {
                 "owner": "BAN",
@@ -359,6 +352,55 @@
                 "add_core_of": [
                     "KOR", "PRK"
                 ]
+            }
+        },
+        {
+            "target": [ 407, 406, 587, 402, 583, 404, 881, 590, 882, 586, 588, 589 ],
+            "history": {
+                "owner": "KAZ",
+                "add_core_of": "KAZ"
+            }
+        },
+        {
+            "target": [ 823, 831, 585, 830, 405 ],
+            "history": {
+                "owner": "UZB",
+                "add_core_of": "UZB"
+            }
+        },
+        {
+            "target": [ 584, 832 ],
+            "history": {
+                "owner": "TMS",
+                "add_core_of": "TMS"
+            }
+        },
+        {
+            "target": [ 732 ],
+            "history": {
+                "owner": "KYR",
+                "add_core_of": "KYR"
+            }
+        },
+        {
+            "target": [ 742 ],
+            "history": {
+                "owner": "TAJ",
+                "add_core_of": "TAJ"
+            }
+        },
+        {
+            "target": [ 231, 826 ],
+            "history": {
+                "owner": "GEO",
+                "add_core_of": "GEO"
+            }
+        },
+        {
+            "target": [ 230 ],
+            "history": {
+                "owner": "ARM",
+                "add_core_of": "ARM"
             }
         }
     ]
