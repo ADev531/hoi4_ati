@@ -3,8 +3,8 @@ state={
 	name="STATE_230"
 
 	history={
-		owner = RUS
-		add_core_of = RUS
+		owner = ARM
+		add_core_of = ARM
 		victory_points = {
 			12320 3
 		}

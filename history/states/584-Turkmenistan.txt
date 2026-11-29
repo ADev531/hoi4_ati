@@ -4,8 +4,8 @@ state = {
 
 	history = {
 	
-		owner = RUS
-		add_core_of = RUS
+		owner = TMS
+		add_core_of = TMS
 		
 		victory_points = {
 			12333 2

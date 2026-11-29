@@ -15,7 +15,8 @@ state = {
 	
 	history = {
 
-		owner = SLO
+		owner = CZE
+		add_core_of = CZE
 		add_core_of = SLO
 
 		buildings = {

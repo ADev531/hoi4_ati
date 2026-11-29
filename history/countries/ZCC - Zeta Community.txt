@@ -1,0 +1,39 @@
+capital = 1494
+
+oob = "ZCC_2000"
+
+set_research_slots = 2
+set_convoys = 0
+set_stability = 0.3
+
+set_cosmetic_tag = ZCC_pol_lith
+
+set_politics = {
+    ruling_party = progressivism
+    last_election = "1999.12.25"
+    election_frequency = 1
+    elections_allowed = no
+}
+    
+set_popularities = {
+    anarchism = 6
+    communism = 6
+    libertarian_socialism = 6
+    social_democracy = 6
+    progressivism = 16
+    liberalism = 6
+    liberal_conservatism = 6
+    conservatism = 6
+    authoritarian_convervatism = 6
+    despotism = 6
+    pseudo_fascism = 6
+    fascism = 6
+    national_socialism = 6
+    third_position = 6
+    transcendentalism = 6
+}
+
+recruit_character = ZCC_polishhussar
+recruit_character = ZCC_adev531
+recruit_character = ZCC_yisayangban
+recruit_character = ZCC_merkava
