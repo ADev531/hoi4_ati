@@ -6,8 +6,8 @@ state={
 	}
 
 	history={
-		owner = RUS
-		add_core_of = RUS
+		owner = AZR
+		add_core_of = AZR
 		victory_points = {
 			7661 10 
 		}

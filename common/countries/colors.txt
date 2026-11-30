@@ -9,8 +9,8 @@ ENG = {
 	color_ui = rgb { 255 73 121 }
 }
 RUS = {
-	color = rgb { 125 13 24 }
-	color_ui = rgb { 163 17 31 }
+	color = rgb { 0 98 43 }
+	color_ui = rgb { 0 100 50 }
 }
 SWE = {
 	color = rgb { 36 132 247 }

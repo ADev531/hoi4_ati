@@ -34,7 +34,7 @@
             }
         },
         {
-            "target": [ 133, 121, 136, 120 ],
+            "target": [ 133, 121, 136, 120, 933 ],
             "history": {
                 "owner": "SCO",
                 "add_core_of": "SCO"
@@ -65,7 +65,7 @@
             }
         },
         {
-            "target": [ 96, 95, 94, 93, 91, 89 ],
+            "target": [ 96, 95, 94, 93, 91 ],
             "history": {
                 "owner": "RUS",
                 "add_core_of": "RUS",
@@ -230,6 +230,15 @@
             "history": {
                 "owner": "UKR",
                 "add_core_of": "UKR"
+            }
+        },
+        {
+            "target": [ 73 ],
+            "history": {
+                "owner": "UKR",
+                "add_core_of": [
+                    "UKR", "CZE", "SLO"
+                ]
             }
         },
         {
@@ -401,6 +410,222 @@
             "history": {
                 "owner": "ARM",
                 "add_core_of": "ARM"
+            }
+        },
+        {
+            "target": [ 229 ],
+            "history": {
+                "owner": "AZR",
+                "add_core_of": "AZR"
+            }
+        },
+        {
+            "target": [ 272 ],
+            "history": {
+                "owner": "SEN",
+                "add_core_of": "SEN"
+            }
+        },
+        {
+            "target": [ 701 ],
+            "history": {
+                "owner": "GAM",
+                "add_core_of": "GAM"
+            }
+        },
+        {
+            "target": [ 269, 559, 844, 268 ],
+            "history": {
+                "owner": "SOM",
+                "add_core_of": "SOM"
+            }
+        },
+        {
+            "target": [ 660 ],
+            "history": {
+                "owner": "CAR",
+                "add_core_of": "CAR"
+            }
+        },
+        {
+            "target": [ 773 ],
+            "history": {
+                "owner": "CMR",
+                "add_core_of": "CMR"
+            }
+        },
+        {
+            "target": [ 515, 781 ],
+            "history": {
+                "owner": "NGR",
+                "add_core_of": "NGR"
+            }
+        },
+        {
+            "target": [ 772 ],
+            "history": {
+                "owner": "RCG",
+                "add_core_of": "RCG"
+            }
+        },
+        {
+            "target": [ 539 ],
+            "history": {
+                "owner": "GAB",
+                "add_core_of": "GAB"
+            }
+        },
+        {
+            "target": [ 782, 898, 899, 556 ],
+            "history": {
+                "owner": "MLI",
+                "add_core_of": "MLI"
+            }
+        },
+        {
+            "target": [ 786, 557 ],
+            "history": {
+                "owner": "MRT",
+                "add_core_of": "MRT"
+            }
+        },
+        {
+            "target": [ 779 ],
+            "history": {
+                "owner": "IVO",
+                "add_core_of": "IVO"
+            }
+        },
+        {
+            "target": [ 296, 780, 296 ],
+            "history": {
+                "owner": "GNA",
+                "add_core_of": "GNA"
+            }
+        },
+        {
+            "target": [ 543 ],
+            "history": {
+                "owner": "MAD",
+                "add_core_of": "MAD"
+            }
+        },
+        {
+            "target": [ 796, 540, 892, 891 ],
+            "history": {
+                "owner": "ANG",
+                "add_core_of": "ANG"
+            }
+        },
+        {
+            "target": [ 297 ],
+            "history": {
+                "owner": "EQG",
+                "add_core_of": "EQG"
+            }
+        },
+        {
+            "target": [ 901, 902 ],
+            "history": {
+                "owner": "NGA",
+                "add_core_of": [
+                    "NGA", "SOK"
+                ]
+            }
+        },
+        {
+            "target": [ 558 ],
+            "history": {
+                "owner": "NGA",
+                "add_core_of": "NGA"
+            }
+        },
+        {
+            "target": [ 900 ],
+            "history": {
+                "owner": "NGA",
+                "add_core_of": [
+                    "NGA", "BIA"
+                ]
+            }
+        },
+        {
+            "target": [ 659 ],
+            "history": {
+                "owner": "YEM",
+                "add_core_of": "YEM"
+            }
+        },
+        {
+            "target": [ 454 ],
+            "history": {
+                "owner": "ISR",
+                "add_core_of": [
+                    "ISR", "PAL"
+                ]
+            }
+        },
+        {
+            "target": [ 183 ],
+            "history": {
+                "owner": "CYP",
+                "add_core_of": "CYP"
+            }
+        },
+        {
+            "target": [ 774, 775 ],
+            "history": {
+                "owner": "CHA",
+                "add_core_of": "CHA"
+            }
+        },
+        {
+            "target": [ 777 ],
+            "history": {
+                "owner": "TOG",
+                "add_core_of": "TOG"
+            }
+        },
+        {
+            "target": [ 776, 778 ],
+            "history": {
+                "owner": "VOL",
+                "add_core_of": "VOL"
+            }
+        },
+        {
+            "target": [ 736, 102, 853 ],
+            "history": {
+                "owner": "SLV",
+                "add_core_of": "SLV"
+            }
+        },
+        {
+            "target": [ 109, 103, 852 ],
+            "history": {
+                "owner": "CRO",
+                "add_core_of": "CRO"
+            }
+        },
+        {
+            "target": [ 104, 804 ],
+            "history": {
+                "owner": "BOS",
+                "add_core_of": "BOS"
+            }
+        },
+        {
+            "target": [ 970, 106 ],
+            "history": {
+                "owner": "MAC",
+                "add_core_of": "MAC"
+            }
+        },
+        {
+            "target": [ 105 ],
+            "history": {
+                "owner": "MNT",
+                "add_core_of": "MNT"
             }
         }
     ]

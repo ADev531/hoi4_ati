@@ -222,6 +222,26 @@ guiTypes = {
 	#	
 	#}	
 	
+	### MAIN MENU PANEL (upperleft)
+	containerWindowType = {
+		name = "mainmenu_panel_upperleft"
+		position = { x = 72 y = -10 }
+		size = { width = 750 height = 450 }
+		Orientation = lower_left
+		Origo = lower_left
+				
+		background = {
+			name = "Background"		
+			quadTextureSprite = "GFX_tiled_window"
+		}
+
+		iconType = {
+			name ="frontend_game_logo"
+			spriteType = "GFX_frontend_game_logo"
+			position = { x= 20 y = 20 }
+		}
+	}
+
 	### MAIN MENU PANEL (upperright)
 	containerWindowType = {
 		name ="mainmenu_panel_upperright"
@@ -258,19 +278,14 @@ guiTypes = {
 	### SINGLE PLAYER MENU
 	containerWindowType = {
 		name = "mainmenu_single_player"
-		position = { x=0 y =0}
-		size = { width = 320 height = 395}
-		Orientation = CENTER
-		Origo = center	
-				
-		background = {
-			name = "Background"		
-			quadTextureSprite ="GFX_tiled_window"
-		}
-		
+		position = { x=505 y=-10 }
+		size = { width = 306 height = 450 }
+		Orientation = lower_left
+		Origo = lower_left
+
 		ButtonType = {
 			name = "sp_continue_button"
-			position = { x = 16 y = 18 }
+			position = { x = 8 y = 20 }
 			quadTextureSprite ="GFX_main_lobby_button"	
 			buttonText = "FE_CONTINUE"
 			buttonFont = "hoi_24header"
@@ -281,7 +296,7 @@ guiTypes = {
 		iconType = {
 			name = "sp_continue_flag_left"
 			quadTextureSprite ="GFX_flag_small2_not_masked"
-			position = { x= 35 y = 22 }
+			position = { x = 25 y = 24 }
 			Orientation = "UPPER_LEFT"
 			alwaystransparent = yes
 		}
@@ -289,7 +304,7 @@ guiTypes = {
 		iconType = {
 			name = "sp_continue_flag_left_overlay"
 			quadTextureSprite ="GFX_flag_small2_not_masked"
-			position = { x= 35 y = 22 }
+			position = { x = 25 y = 24 }
 			Orientation = "UPPER_LEFT"
 			alwaystransparent = yes
 		}
@@ -297,7 +312,7 @@ guiTypes = {
 		iconType = {
 			name = "sp_continue_flag_right"
 			quadTextureSprite ="GFX_flag_small2_not_masked"
-			position = { x= 245 y = 22 }
+			position = { x = 236 y = 24 }
 			Orientation = "UPPER_LEFT"
 			alwaystransparent = yes
 		}
@@ -305,14 +320,14 @@ guiTypes = {
 		iconType = {
 			name = "sp_continue_flag_right_overlay"
 			quadTextureSprite ="GFX_flag_small2_not_masked"
-			position = { x= 245 y = 22 }
+			position = { x = 236 y = 24 }
 			Orientation = "UPPER_LEFT"
 			alwaystransparent = yes
 		}
 		
 		ButtonType = {
 			name = "sp_new_button"
-			position = { x = 16 y = 58 }
+			position = { x = 8 y = 60 }
 			quadTextureSprite ="GFX_main_lobby_button"	
 			buttonText = "FE_NEW"
 			buttonFont = "hoi_24header"
@@ -322,7 +337,7 @@ guiTypes = {
 		
 		ButtonType = {
 			name = "sp_load_button"
-			position = {  x = 16 y = 98 }
+			position = { x = 8 y = 100 }
 			quadTextureSprite ="GFX_main_lobby_button"	
 			buttonText = "MENU_BAR_LOAD"
 			buttonFont = "hoi_24header"
@@ -332,7 +347,7 @@ guiTypes = {
 		
 		ButtonType = {
 			name = "sp_tutorial_button"
-			position = { x = 16 y = 138}
+			position = { x = 8 y = 140 }
 			quadTextureSprite ="GFX_main_lobby_button"	
 			buttonText = "FE_TUTORIAL"
 			buttonFont = "hoi_24header"
@@ -342,7 +357,7 @@ guiTypes = {
 		
 		ButtonType = {
 			name = "sp_back_button"
-			position = { x = 16 y = 218 }
+			position = { x = 8 y = 220 }
 			quadTextureSprite ="GFX_main_lobby_button"	
 			buttonText = "BACK"
 			buttonFont = "hoi_24header"
@@ -355,22 +370,14 @@ guiTypes = {
 	### MAIN MENU PANEL (bottom)
 	containerWindowType = {
 		name ="mainmenu_panel_bottom"
-		position = { x=72 y=450 }
-		show_position = { x=72 y=-10 }
-		animation_type = decelerated
-		animation_time = 1000
-		size = { width = 750 height = 450 }
+		position = { x=505 y=-10 }
+		size = { width = 306 height = 450 }
 		Orientation = lower_left
-		Origo = lower_left		
-				
-		background = {
-			name = "Background"		
-			quadTextureSprite ="GFX_tiled_window"
-		}
+		Origo = lower_left
 			
 		ButtonType = {
 			name = "single_player_button"
-			position = { x = 442 y = 20 }
+			position = { x = 8 y = 20 }
 			quadTextureSprite ="GFX_main_lobby_button"
 			font = "hoi_24header"			
 			text = "FE_SINGLE_PLAYER"				
@@ -380,7 +387,7 @@ guiTypes = {
 
 		ButtonType = {
 			name = "multi_player_button"
-			position = { x = 442 y = 60 }
+			position = { x = 8 y = 60 }
 			quadTextureSprite ="GFX_main_lobby_button"
 			font = "hoi_24header"			
 			text = "FE_MULTI_PLAYER"			
@@ -399,31 +406,31 @@ guiTypes = {
 
 		instantTextBoxType = {
 			name ="ati_version_label"
-			position = { x = 424 y = 375 }
+			position = { x = 0 y = 375 }
 			textureFile = ""
 			font = "hoi_18b"
 			borderSize = {x = 0 y = 0}
 			text = "ati_version"
 			format = centre
-			maxWidth = 320
+			maxWidth = 306
 			maxHeight = 20
 		}
 
 		instantTextBoxType = {
 			name ="version_label"
-			position = { x = 424 y = 411 }
+			position = { x = 0 y = 411 }
 			textureFile = ""
 			font = "hoi_18b"
 			borderSize = {x = 0 y = 0}
 			text = "ALPHA"	
 			format = centre
-			maxWidth = 320
+			maxWidth = 306
 			maxHeight = 20	
 		}
 		
 		ButtonType = {
 			name = "settings_button"
-			position = { x = 442 y = 100 }
+			position = { x = 8 y = 100 }
 			quadTextureSprite ="GFX_main_lobby_button"	
 			buttonText = "OPTIONS"
 			buttonFont = "hoi_24header"
@@ -433,7 +440,7 @@ guiTypes = {
 		
 		buttonType = {
 			name = "career_profile_button"
-			position = { x = 442 y = 140 }
+			position = { x = 8 y = 140 }
 			quadTextureSprite ="GFX_main_lobby_button"
 			buttonText = "MENU_BAR_CAREER_PROFILE"
 			buttonFont = "hoi_24header"
@@ -452,7 +459,7 @@ guiTypes = {
 		
 		buttonType = {
 			name = "friends_button"
-			position = { x = 442 y = 180 }
+			position = { x = 8 y = 180 }
 			quadTextureSprite ="GFX_main_lobby_button"
 			buttonText = "MENU_BAR_FRIENDS"
 			buttonFont = "hoi_24header"
@@ -462,7 +469,7 @@ guiTypes = {
 		
 		ButtonType = {
 			name = "nudge_button"
-			position = { x = 442 y = 220 }
+			position = { x = 8 y = 220 }
 			quadTextureSprite ="GFX_main_lobby_button"	
 			buttonText = "Nudge!"
 			buttonFont = "hoi_24header"
@@ -470,7 +477,7 @@ guiTypes = {
 
 		ButtonType = {
 			name = "exit_button"
-			position = { x = 442 y = 270 }
+			position = { x = 8 y = 270 }
 			quadTextureSprite ="GFX_main_lobby_button"
 			font = "hoi_24header"			
 			text = "FE_EXIT"			
@@ -478,15 +485,9 @@ guiTypes = {
 			oversound = ui_menu_over
 		}
 
-		iconType = {
-			name ="frontend_game_logo"
-			spriteType = "GFX_frontend_game_logo"
-			position = { x= 20 y = 20 }
-		}
-
 		containerWindowType = {
             name = "urls"
-			position = { x=532 y=322 }
+			position = { x=98 y=322 }
 
             ButtonType = {
                 name = "jwiki_button"

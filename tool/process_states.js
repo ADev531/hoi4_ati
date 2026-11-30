@@ -70,19 +70,19 @@ const statesToProcess = {};
 
 let processedFiles = 0;
 
-rmSync("output", { "recursive": true, "force": true });
-mkdirSync("output");
+rmSync("../history/states", { "recursive": true, "force": true });
+mkdirSync("../history/states");
 
 for (let i = 0; i < processTargets.statesToProcess.length; i++) {
     const entry = processTargets.statesToProcess[i];
     const target = entry.target;
-    
+
     for (let si = 0; si < target.length; si++) {
         statesToProcess[target[si]] = entry;
     }
 }
 
-stateFiles.forEach(function(file) {
+stateFiles.forEach(function (file) {
     let content = readFileSync("states/" + file).toString();
     let flag = false; // whether to save new file
 
@@ -98,7 +98,7 @@ stateFiles.forEach(function(file) {
     for (let i = 0; i < lines.length;) {
         const line = lines[i];
         const pairMatches = keyValueRegex.exec(line);
-        
+
         if (pairMatches) {
             const key = pairMatches[1].toLowerCase();
             const value = pairMatches[2];
@@ -111,7 +111,7 @@ stateFiles.forEach(function(file) {
                     if (lines[eb].trim().includes('{')) {
                         bracketLevel++;
                     }
-                    
+
                     if (lines[eb].trim().includes('}')) {
                         bracketLevel--;
                         if (bracketLevel <= 0) break;
@@ -156,7 +156,7 @@ stateFiles.forEach(function(file) {
         }
 
         if (entry.entriesToRemove) {
-            entry.entriesToRemove.forEach(function(key) {
+            entry.entriesToRemove.forEach(function (key) {
                 content = content.replaceAll(createEntryRegexWithKey(key, "g"), "");
             });
         }
@@ -168,7 +168,7 @@ stateFiles.forEach(function(file) {
     }
 
     if (flag) {
-        writeFileSync("./output/" + file, content);
+        writeFileSync("../history/states/" + file, content);
         console.log("Processed " + file);
         processedFiles++;
     }
