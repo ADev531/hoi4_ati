@@ -2,4 +2,4 @@ files:
   - source: /localisation/english/*
     translation: /localisation/%language%/%file_name%_l_%language%.yml
     translation_replace:
-    - _l_english: ""
+     "_l_english": ""
