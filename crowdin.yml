@@ -3,6 +3,6 @@ files:
     translation: /localisation/%language%/%file_name%_l_%hoi4_language%.yml
     translation_replace:
      "_l_english": ""
-    language_mapping:
+    languages_mapping:
      hoi4_language:
       ko: korean
