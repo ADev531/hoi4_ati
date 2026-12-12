@@ -1,5 +1,8 @@
 files:
   - source: /localisation/english/*
-    translation: /localisation/%language%/%file_name%_l_%language%.yml
+    translation: /localisation/%language%/%file_name%_l_%hoi4_language%.yml
     translation_replace:
      "_l_english": ""
+    language_mapping:
+     hoi4_language:
+      ko: korean
