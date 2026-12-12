@@ -1,0 +1,7 @@
+﻿l_english:
+  SUPEREVENT_TITLE: "[GetSupereventTitle]"
+  SUPEREVENT_QUOTE: "[GetSupereventQuote]"
+  SUPEREVENT_OPTION: "[GetSupereventOption]"
+  TEST_SUPEREVENT_TITLE: "Test Superevent"
+  TEST_SUPEREVENT_QUOTE: "\"This is a test, and as you know, this quote isn't funny.\"\n\n- ADev531"
+  TEST_SUPEREVENT_OPTION: "No, it is funny."
