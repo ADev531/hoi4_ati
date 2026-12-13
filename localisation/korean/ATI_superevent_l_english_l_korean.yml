@@ -1,0 +1,7 @@
+﻿l_korean:
+  SUPEREVENT_TITLE: "[GetSupereventTitle]"
+  SUPEREVENT_QUOTE: "[GetSupereventQuote]"
+  SUPEREVENT_OPTION: "[GetSupereventOption]"
+  TEST_SUPEREVENT_TITLE: "슈퍼 이벤트 테스트"
+  TEST_SUPEREVENT_QUOTE: "\"이건 테스트고, 아시다시피, 딱히 재미가 없어요.\"\n\n- ADev531"
+  TEST_SUPEREVENT_OPTION: "아뇨, 재밌기만 한 걸요."
