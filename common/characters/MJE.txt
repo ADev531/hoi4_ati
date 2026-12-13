@@ -19,7 +19,7 @@ characters = {
         }
 
         advisor = {
-            slot = chief_minister
+            slot = head_of_government
             idea_token = GER_helmut_kohl
             
             allowed = {
