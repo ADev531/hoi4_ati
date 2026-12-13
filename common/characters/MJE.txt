@@ -1,0 +1,30 @@
+characters = {
+    GER_johannes_rau = {
+        portraits = {
+            civilian = {
+                large = GFX_portrait_GER_johannes_rau
+            }
+        }
+
+        country_leader = {
+            ideology = tranditionalist_conservatism
+        }
+    }
+
+    GER_helmut_kohl = {
+        portraits = {
+            civilian = {
+                small = GFX_portrait_GER_helmut_kohl
+            }
+        }
+
+        advisor = {
+            slot = chief_minister
+            idea_token = GER_helmut_kohl
+            
+            allowed = {
+				original_tag = GER
+			}
+        }
+    }
+}

@@ -30,3 +30,6 @@ set_popularities = {
     third_position = 6
     transcendentalism = 6
 }
+
+create_faction_from_template = faction_template_pta
+add_to_faction = JOR

@@ -21,6 +21,16 @@ characters = {
         country_leader = {
 			ideology = centrism
 		}
+
+        advisor = {
+            slot = chief_minister
+            idea_token = ZCC_adev531
+            traits = { high_level_manager }
+            
+            allowed = {
+				original_tag = ZCC
+			}
+        }
     }
 
     ZCC_yisayangban = {
@@ -56,6 +66,16 @@ characters = {
 
         country_leader = {
             ideology = progressivism_ideology
+        }
+
+        advisor = {
+            slot = foreign_minister
+            idea_token = ZCC_miles
+            traits = { furry_recruitment_team_manager }
+            
+            allowed = {
+				original_tag = ZCC
+			}
         }
     }
 }

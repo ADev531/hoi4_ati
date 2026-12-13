@@ -80,6 +80,7 @@ ideologies = {
     conservatism = {
         types = {
             moderate_putinism = { }
+            tranditionalist_conservatism = { }
         }
 
         color = { 36 89 173 }
@@ -171,7 +172,7 @@ ideologies = {
 
 
             wilderness = {
-                can_be_selected_randomly = no
+                can_be_randomly_selected = no
             }
         }
 

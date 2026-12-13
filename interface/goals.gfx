@@ -92,8 +92,8 @@ spriteTypes = {
         name = GFX_focus_SAF_independence_from_the_company_aborted
         textureFile = "gfx/interface/goals/focus_SAF_independence_from_the_company_aborted.dds"
         noOfFrames = 15
-		animation_rate_fps = 15
-		looping = yes
-		play_on_show = yes
+	animation_rate_fps = 15
+	looping = yes
+	play_on_show = yes
     }
 }

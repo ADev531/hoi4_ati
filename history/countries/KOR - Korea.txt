@@ -30,3 +30,5 @@ set_popularities = {
     third_position = 6
     transcendentalism = 6
 }
+
+recruit_character = KOR_kim_dae_jung

@@ -31,4 +31,17 @@ set_popularities = {
     transcendentalism = 5
 }
 
+create_faction_from_template = faction_template_cis
+add_to_faction = UKR
+add_to_faction = BLR
+add_to_faction = GEO
+add_to_faction = ARM
+add_to_faction = AZR
+add_to_faction = KAZ
+add_to_faction = KYR
+add_to_faction = UZB
+add_to_faction = TAJ
+add_to_faction = TMS
+add_to_faction = SER
+
 recruit_character = RUS_vladimir_putin

@@ -30,3 +30,7 @@ set_popularities = {
     third_position = 6
     transcendentalism = 6
 }
+
+create_faction_from_template = faction_template_unes
+add_to_faction = GRE
+add_to_faction = CYP

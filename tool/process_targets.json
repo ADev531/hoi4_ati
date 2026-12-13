@@ -627,6 +627,37 @@
                 "owner": "MNT",
                 "add_core_of": "MNT"
             }
+        },
+        {
+            "target": [ 1023 ],
+            "history": {
+                "owner": "BRN",
+                "add_core_of": [
+                    "BRN", "INS"
+                ]
+            }
+        },
+        {
+            "target": [ 1021 ],
+            "history": {
+                "owner": "SNG",
+                "add_core_of": "SNG"
+            }
+        },
+        {
+            "target": [ 183 ],
+            "history": {
+                "owner": "CYP",
+                "add_core_of": "CYP"
+            }
+        },
+        {
+            "target": [ 454 ],
+            "history": {
+                "owner": "ISR",
+                "add_core_of": "ISR",
+                "add_claim_by": "PAL"
+            }
         }
     ]
 }

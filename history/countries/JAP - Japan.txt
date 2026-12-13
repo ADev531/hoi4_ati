@@ -30,3 +30,13 @@ set_popularities = {
     third_position = 6
     transcendentalism = 6
 }
+
+create_faction_from_template = faction_template_wpto
+add_to_faction = KOR
+add_to_faction = ROC
+add_to_faction = PHI
+add_to_faction = MAL
+add_to_faction = INS
+add_to_faction = BRN
+add_to_faction = SIA
+add_to_faction = SNG

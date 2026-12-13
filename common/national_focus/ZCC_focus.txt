@@ -11,7 +11,7 @@ focus_tree = {
 
     focus = {
 		id = ZCC_equality_for_creators
-		icon = GFX_focus_KOR_flying_to_the_moon
+		icon = GFX_focus_unknown
 
 		x = 11
 		y = 0
@@ -33,7 +33,7 @@ focus_tree = {
 
 	focus = {
 		id = ZCC_configure_management_team
-		icon = GFX_focus_KOR_flying_to_the_moon
+		icon = GFX_focus_unknown
 
 		relative_position_id = ZCC_equality_for_creators
 		x = 0
@@ -54,7 +54,7 @@ focus_tree = {
 
 	focus = {
 		id = ZCC_establish_security_team
-		icon = GFX_focus_KOR_flying_to_the_moon
+		icon = GFX_focus_unknown
 
 		relative_position_id = ZCC_configure_management_team
 		x = 0
@@ -74,7 +74,7 @@ focus_tree = {
 
 	focus = {
 		id = ZCC_expand_influence
-		icon = GFX_focus_KOR_flying_to_the_moon
+		icon = GFX_focus_unknown
 
 		relative_position_id = ZCC_configure_management_team
 		x = 7
@@ -94,7 +94,7 @@ focus_tree = {
 
 	focus = {
 		id = ZCC_furry_friendly
-		icon = GFX_focus_KOR_flying_to_the_moon
+		icon = GFX_focus_unknown
 
 		relative_position_id = ZCC_expand_influence
 		x = -2
@@ -120,7 +120,7 @@ focus_tree = {
 
 	focus = {
 		id = ZCC_establish_furry_autonomy_state
-		icon = GFX_focus_KOR_flying_to_the_moon
+		icon = GFX_focus_unknown
 
 		relative_position_id = ZCC_furry_friendly
 		x = -1
@@ -140,7 +140,7 @@ focus_tree = {
 
 	focus = {
 		id = ZCC_reject_furries
-		icon = GFX_focus_KOR_flying_to_the_moon
+		icon = GFX_focus_unknown
 
 		relative_position_id = ZCC_expand_influence
 		x = 4
@@ -161,7 +161,7 @@ focus_tree = {
 
 	focus = {
 		id = ZCC_our_very_own_intelligence_ministry
-		icon = GFX_focus_KOR_flying_to_the_moon
+		icon = GFX_focus_unknown
 
 		relative_position_id = ZCC_establish_security_team
 		x = 0
@@ -181,7 +181,7 @@ focus_tree = {
 
 	focus = {
 		id = ZCC_OC_community
-		icon = GFX_focus_KOR_flying_to_the_moon
+		icon = GFX_focus_unknown
 
 		relative_position_id = ZCC_furry_friendly
 		x = 1
@@ -201,7 +201,7 @@ focus_tree = {
 
 	focus = {
 		id = ZCC_3S_politics
-		icon = GFX_focus_KOR_flying_to_the_moon
+		icon = GFX_focus_unknown
 
 		relative_position_id = ZCC_establish_furry_autonomy_state
 		x = -1
@@ -221,7 +221,7 @@ focus_tree = {
 
 	focus = {
 		id = ZCC_build_the_back_street
-		icon = GFX_focus_KOR_flying_to_the_moon
+		icon = GFX_focus_unknown
 
 		relative_position_id = ZCC_3S_politics
 		x = -1
@@ -241,7 +241,7 @@ focus_tree = {
 
 	focus = {
 		id = ZCC_limit_political_conservations
-		icon = GFX_focus_KOR_flying_to_the_moon
+		icon = GFX_focus_unknown
 
 		relative_position_id = ZCC_3S_politics
 		x = 1
@@ -257,7 +257,7 @@ focus_tree = {
 
 	focus = {
 		id = ZCC_focus_on_korea
-		icon = GFX_focus_KOR_flying_to_the_moon
+		icon = GFX_focus_unknown
 
 		relative_position_id = ZCC_OC_community
 		x = 0
@@ -275,7 +275,7 @@ focus_tree = {
 
 	focus = {
 		id = ZCC_toward_the_world
-		icon = GFX_focus_KOR_flying_to_the_moon
+		icon = GFX_focus_unknown
 
 		relative_position_id = ZCC_OC_community
 		x = 2
@@ -293,7 +293,7 @@ focus_tree = {
 
 	focus = {
 		id = ZCC_promote_head_of_administration
-		icon = GFX_focus_KOR_flying_to_the_moon
+		icon = GFX_focus_unknown
 
 		relative_position_id = ZCC_configure_management_team
 		x = -6
@@ -313,7 +313,7 @@ focus_tree = {
 
 	focus = {
 		id = ZCC_civil_administrators
-		icon = GFX_focus_KOR_flying_to_the_moon
+		icon = GFX_focus_unknown
 
 		relative_position_id = ZCC_promote_head_of_administration
 		x = -2
@@ -330,7 +330,7 @@ focus_tree = {
 
 	focus = {
 		id = ZCC_install_office_of_total_administration
-		icon = GFX_focus_KOR_flying_to_the_moon
+		icon = GFX_focus_unknown
 
 		relative_position_id = ZCC_promote_head_of_administration
 		x = 2
@@ -347,7 +347,7 @@ focus_tree = {
 
 	focus = {
 		id = ZCC_a_community_or_a_country
-		icon = GFX_focus_KOR_flying_to_the_moon
+		icon = GFX_focus_unknown
 
 		relative_position_id = ZCC_equality_for_creators
 		x = 20

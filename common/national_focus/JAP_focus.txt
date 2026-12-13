@@ -23,7 +23,7 @@ focus_tree = {
 			country_event = jap.1
 
             hidden_effect = {
-                scoped_play_song = "redsunset"
+                scoped_play_song = "rustynail"
             }
 		}
 	}

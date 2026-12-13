@@ -19,7 +19,7 @@ bookmarks = {
 		# scrollable_country_list = yes       # defaults to no: scroll the minor list with its vertical scrollbar instead of the overflow dropdown
 
 		FRA = {
-			history = RUS_GATHERING_STORM_DESC
+			history = FRA_THE_NEW_MILLENNIUM_DESC
 			ideology = authoritarian_conservatism
 
 			ideas = {
@@ -32,7 +32,7 @@ bookmarks = {
 		}
 
 		ENG = {
-			history = RUS_GATHERING_STORM_DESC
+			history = ENG_THE_NEW_MILLENNIUM_DESC
 			ideology = authoritarian_conservatism
 
 			ideas = {
@@ -45,7 +45,7 @@ bookmarks = {
 		}
 
 		GER = {
-			history = RUS_GATHERING_STORM_DESC
+			history = GER_THE_NEW_MILLENNIUM_DESC
 			ideology = authoritarian_conservatism
 
 			ideas = {
@@ -58,7 +58,7 @@ bookmarks = {
 		}
 
 		PRC = {
-			history = RUS_GATHERING_STORM_DESC
+			history = PRC_THE_NEW_MILLENNIUM_DESC
 			ideology = authoritarian_conservatism
 
 			ideas = {
@@ -71,7 +71,7 @@ bookmarks = {
 		}
 
 		JAP = {
-			history = RUS_GATHERING_STORM_DESC
+			history = JAP_THE_NEW_MILLENNIUM_DESC
 			ideology = authoritarian_conservatism
 
 			ideas = {
@@ -84,7 +84,7 @@ bookmarks = {
 		}
 
 		KOR = {
-			history = RUS_GATHERING_STORM_DESC
+			history = KOR_THE_NEW_MILLENNIUM_DESC
 			ideology = authoritarian_conservatism
 
 			ideas = {
@@ -97,7 +97,7 @@ bookmarks = {
 		}
 
 		RUS = {
-			history = RUS_GATHERING_STORM_DESC
+			history = RUS_THE_NEW_MILLENNIUM_DESC
 			ideology = authoritarian_conservatism
 
 			ideas = {
@@ -110,7 +110,7 @@ bookmarks = {
 		}
 
 		SCO = {
-			history = RUS_GATHERING_STORM_DESC
+			history = SCO_THE_NEW_MILLENNIUM_DESC
 			ideology = authoritarian_conservatism
 
 			minor = yes
@@ -125,7 +125,7 @@ bookmarks = {
 		}
 
 		WLS = {
-			history = RUS_GATHERING_STORM_DESC
+			history = WLS_THE_NEW_MILLENNIUM_DESC
 			ideology = authoritarian_conservatism
 
 			minor = yes
@@ -140,7 +140,7 @@ bookmarks = {
 		}
 
 		IRE = {
-			history = RUS_GATHERING_STORM_DESC
+			history = IRE_THE_NEW_MILLENNIUM_DESC
 			ideology = authoritarian_conservatism
 
 			minor = yes
@@ -155,7 +155,7 @@ bookmarks = {
 		}
 
 		SAF = {
-			history = RUS_GATHERING_STORM_DESC
+			history = SAF_THE_NEW_MILLENNIUM_DESC
 			ideology = authoritarian_conservatism
 
 			minor = yes
@@ -170,7 +170,7 @@ bookmarks = {
 		}
 
 		UKR = {
-			history = RUS_GATHERING_STORM_DESC
+			history = UKR_THE_NEW_MILLENNIUM_DESC
 			ideology = authoritarian_conservatism
 
 			minor = yes
@@ -185,7 +185,7 @@ bookmarks = {
 		}
 
 		ROC = {
-			history = RUS_GATHERING_STORM_DESC
+			history = ROC_THE_NEW_MILLENNIUM_DESC
 			ideology = authoritarian_conservatism
 
 			minor = yes
@@ -200,7 +200,7 @@ bookmarks = {
 		}
 
 		PRK = {
-			history = RUS_GATHERING_STORM_DESC
+			history = PRK_THE_NEW_MILLENNIUM_DESC
 			ideology = authoritarian_conservatism
 
 			minor = yes

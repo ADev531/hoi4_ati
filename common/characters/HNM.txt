@@ -1,0 +1,13 @@
+﻿characters = {
+    KOR_kim_dae_jung = {
+        portraits = {
+            civilian = {
+                large = GFX_portrait_KOR_kim_dae_jung
+            }
+        }
+
+        country_leader = {
+            ideology = kdjism
+        }
+    }
+}

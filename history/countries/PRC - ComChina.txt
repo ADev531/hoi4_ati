@@ -16,3 +16,9 @@ set_politics = {
 set_popularities = {
     communism = 100
 }
+
+create_faction_from_template = faction_template_eada
+add_to_faction = PRK
+add_to_faction = VIN
+add_to_faction = CAM
+add_to_faction = LAO
