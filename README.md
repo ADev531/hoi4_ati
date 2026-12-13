@@ -1,6 +1,6 @@
 # hoi4_ati
 
-<img src="https://raw.githubusercontent.com/ADev531/hoi4_ati/main/thumbnail.png" width="100px" height="100px" alt="After The Impact Logo">
+<img src="https://raw.githubusercontent.com/ADev531/hoi4_ati/main/thumbnail.png" width="200px" height="200px" alt="After The Impact Logo">
 
 [![Crowdin](https://badges.crowdin.net/hoi4_ati/localized.svg)](https://crowdin.com)
 
