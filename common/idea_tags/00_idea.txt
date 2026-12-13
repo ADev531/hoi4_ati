@@ -18,7 +18,7 @@ idea_categories = {
 	}
 	
 	government = {
-		character_slot = chief_minister
+		character_slot = head_of_government
 		character_slot = foreign_minister
 		character_slot = finance_minister
 		character_slot = justice_minister
